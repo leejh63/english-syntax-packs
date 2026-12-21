@@ -1,0 +1,22 @@
+{"id":"V08-01","level":8,"kind":"phrase","term":"to the extent that ~","ko":"~하는 한, ~하는 정도까지","from":"L08-1","in":"To the extent that"}
+{"id":"V08-02","level":8,"kind":"phrase","term":"benefit from ~","ko":"~에서 이익을 얻다","from":"L08-1","in":"benefited from"}
+{"id":"V08-03","level":8,"kind":"phrase","term":"take ~ into consideration","ko":"~을 고려하다","from":"L08-1","in":"take into consideration"}
+{"id":"V08-04","level":8,"kind":"word","term":"perspective","pos":"명사","ko":"관점","from":"L08-1","in":"perspectives"}
+{"id":"V08-05","level":8,"kind":"phrase","term":"enable A to do","ko":"A가 ~할 수 있게 하다","from":"L08-2","in":"enable individuals to"}
+{"id":"V08-06","level":8,"kind":"phrase","term":"adapt to ~","ko":"~에 적응하다","from":"L08-2","in":"adapt","note":"문장에서는 adapt successfully to로 쓰였다"}
+{"id":"V08-07","level":8,"kind":"phrase","term":"no sooner A than B","ko":"A하자마자 B하다","from":"L08-3","in":"No sooner","note":"No sooner가 앞에 오면 had + 주어 순으로 도치된다"}
+{"id":"V08-08","level":8,"kind":"phrase","term":"as to ~","ko":"~에 관하여","from":"L08-3","in":"as to"}
+{"id":"V08-09","level":8,"kind":"word","term":"lift","pos":"동사","ko":"(제한을) 해제하다","from":"L08-3","in":"lifted"}
+{"id":"V08-10","level":8,"kind":"word","term":"address","pos":"동사","ko":"(문제를) 다루다, 해결하려 하다","from":"L08-4","in":"address"}
+{"id":"V08-11","level":8,"kind":"word","term":"anticipate","pos":"동사","ko":"예상하다","from":"L08-4","in":"anticipate"}
+{"id":"V08-12","level":8,"kind":"phrase","term":"rule out","ko":"배제하다","from":"L08-4","in":"ruled out"}
+{"id":"V08-13","level":8,"kind":"phrase","term":"had it not been for ~","ko":"~이 없었다면","from":"L08-5","in":"Had it not been for","note":"If it had not been for ~에서 If가 빠지고 도치된 꼴"}
+{"id":"V08-14","level":8,"kind":"phrase","term":"be regarded as ~","ko":"~로 여겨지다","from":"L08-5","in":"regarded as"}
+{"id":"V08-15","level":8,"kind":"phrase","term":"rest on ~","ko":"~에 근거하다","from":"L08-6","in":"rests on"}
+{"id":"V08-16","level":8,"kind":"phrase","term":"turn away","ko":"돌려보내다","from":"L08-6","in":"turned away"}
+{"id":"V08-17","level":8,"kind":"phrase","term":"take down","ko":"받아 적다","from":"L08-6","in":"take down"}
+{"id":"V08-18","level":8,"kind":"phrase","term":"side by side","ko":"나란히","from":"L08-7","in":"side by side"}
+{"id":"V08-19","level":8,"kind":"word","term":"outweigh","pos":"동사","ko":"~보다 더 크다, ~을 능가하다","from":"L08-8","in":"outweigh"}
+{"id":"V08-20","level":8,"kind":"phrase","term":"cut off","ko":"끊다, 차단하다","from":"L08-9","in":"cut off"}
+{"id":"V08-21","level":8,"kind":"word","term":"reinforce","pos":"동사","ko":"강화하다, 굳히다","from":"L08-10","in":"reinforced"}
+{"id":"V08-22","level":8,"kind":"word","term":"crop","pos":"동사","ko":"(사진의 일부를) 잘라 내다","from":"L08-10","in":"cropped"}

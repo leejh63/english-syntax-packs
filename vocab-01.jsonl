@@ -1,0 +1,13 @@
+{"id":"V01-01","level":1,"kind":"phrase","term":"over time","ko":"시간이 지나면서","from":"L01-1","in":"over time"}
+{"id":"V01-02","level":1,"kind":"phrase","term":"spend time ~ing","ko":"~하며 시간을 보내다","from":"L01-2","in":"spending time"}
+{"id":"V01-03","level":1,"kind":"word","term":"turn","pos":"동사","ko":"(어떤 상태로) 변하다, ~해지다","from":"L01-3","in":"turned","note":"turn + 형용사. turn cold: 추워지다"}
+{"id":"V01-04","level":1,"kind":"word","term":"overnight","pos":"부사","ko":"밤사이에, 하룻밤 사이에","from":"L01-3","in":"overnight"}
+{"id":"V01-05","level":1,"kind":"phrase","term":"find A B","ko":"A가 B하다고 여기다(느끼다)","from":"L01-4","in":"found","note":"B 자리에 형용사가 온다"}
+{"id":"V01-06","level":1,"kind":"word","term":"quite","pos":"부사","ko":"꽤, 상당히","from":"L01-4","in":"quite"}
+{"id":"V01-07","level":1,"kind":"word","term":"deserve","pos":"동사","ko":"~을 받을 만하다, ~할 자격이 있다","from":"L01-5","in":"deserves"}
+{"id":"V01-08","level":1,"kind":"phrase","term":"a second chance","ko":"다시 한 번의 기회","from":"L01-5","in":"a second chance"}
+{"id":"V01-09","level":1,"kind":"word","term":"taste","pos":"동사","ko":"~한 맛이 나다","from":"L01-7","in":"tastes","note":"taste + 형용사"}
+{"id":"V01-10","level":1,"kind":"word","term":"run","pos":"동사","ko":"(가게·사업을) 운영하다","from":"L01-8","in":"runs"}
+{"id":"V01-11","level":1,"kind":"word","term":"bakery","pos":"명사","ko":"빵집","from":"L01-8","in":"bakery"}
+{"id":"V01-12","level":1,"kind":"phrase","term":"make A B","ko":"A를 B하게 만들다","from":"L01-10","in":"made","note":"B 자리에 형용사나 동사원형이 온다"}
+{"id":"V01-13","level":1,"kind":"word","term":"nervous","pos":"형용사","ko":"긴장한, 불안한","from":"L01-10","in":"nervous"}

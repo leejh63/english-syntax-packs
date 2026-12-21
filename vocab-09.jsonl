@@ -1,0 +1,20 @@
+{"id":"V09-01","level":9,"kind":"phrase","term":"come to do","ko":"~하게 되다","from":"L09-1","in":"come to"}
+{"id":"V09-02","level":9,"kind":"phrase","term":"count on ~","ko":"~에 기대다, ~을 믿고 의지하다","from":"L09-1","in":"count on"}
+{"id":"V09-03","level":9,"kind":"phrase","term":"for all ~","ko":"~에도 불구하고","from":"L09-2","in":"For all"}
+{"id":"V09-04","level":9,"kind":"phrase","term":"take care to do","ko":"~하려고 주의를 기울이다, 공을 들이다","from":"L09-2","note":"문장에서는 the care the translators took to preserve로 쓰였다"}
+{"id":"V09-05","level":9,"kind":"phrase","term":"turn on ~","ko":"~에 달려 있다","from":"L09-2","note":"문장에서는 on which the entire opening scene turns로 쓰였다"}
+{"id":"V09-06","level":9,"kind":"word","term":"tenant","pos":"명사","ko":"세입자","from":"L09-3","in":"tenants"}
+{"id":"V09-07","level":9,"kind":"phrase","term":"of little comfort","ko":"별 위안이 되지 않는","from":"L09-3","in":"of little comfort"}
+{"id":"V09-08","level":9,"kind":"phrase","term":"dismiss A as B","ko":"A를 B라고 일축하다","from":"L09-4","in":"dismissed as"}
+{"id":"V09-09","level":9,"kind":"word","term":"reliable","pos":"형용사","ko":"믿을 만한","from":"L09-5","in":"reliable"}
+{"id":"V09-10","level":9,"kind":"phrase","term":"it follows that ~","ko":"(논리적으로) ~라는 결론이 나온다","from":"L09-5","in":"follows that"}
+{"id":"V09-11","level":9,"kind":"word","term":"prevail","pos":"동사","ko":"우세하다, (의견이) 통하다","from":"L09-6","in":"prevail"}
+{"id":"V09-12","level":9,"kind":"phrase","term":"pass for ~","ko":"~로 통하다","from":"L09-7","in":"passed for"}
+{"id":"V09-13","level":9,"kind":"phrase","term":"provided (that) ~","ko":"~라는 조건이라면","from":"L09-7","in":"provided"}
+{"id":"V09-14","level":9,"kind":"phrase","term":"get round to ~ing","ko":"(미루던 일을) 마침내 하다","from":"L09-8","in":"got round to"}
+{"id":"V09-15","level":9,"kind":"word","term":"flattering","pos":"형용사","ko":"좋게 보이게 하는, 듣기 좋은","from":"L09-8","in":"flattering"}
+{"id":"V09-16","level":9,"kind":"word","term":"concession","pos":"명사","ko":"양보","from":"L09-9","in":"concession"}
+{"id":"V09-17","level":9,"kind":"phrase","term":"be prepared to do","ko":"~할 용의가 있다","from":"L09-9","in":"prepared to"}
+{"id":"V09-18","level":9,"kind":"phrase","term":"do without ~","ko":"~없이 지내다","from":"L09-9","in":"do without"}
+{"id":"V09-19","level":9,"kind":"phrase","term":"care for ~","ko":"~을 좋아하다, 중요하게 여기다","from":"L09-10","in":"cared for","note":"주로 부정문에서 쓴다. care little for ~: ~을 대수롭지 않게 여기다"}
+{"id":"V09-20","level":9,"kind":"phrase","term":"from memory","ko":"외워서, 기억만으로","from":"L09-10","in":"from memory"}

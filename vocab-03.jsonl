@@ -1,0 +1,17 @@
+{"id":"V03-01","level":3,"kind":"phrase","term":"engage in ~","ko":"~을 하다, ~에 참여하다","from":"L03-1","in":"engage in"}
+{"id":"V03-02","level":3,"kind":"phrase","term":"tend to do","ko":"~하는 경향이 있다","from":"L03-1","in":"tend to"}
+{"id":"V03-03","level":3,"kind":"phrase","term":"physical activity","ko":"신체 활동","from":"L03-1","in":"physical activity"}
+{"id":"V03-04","level":3,"kind":"phrase","term":"prevent A from ~ing","ko":"A가 ~하지 못하게 하다","from":"L03-2","in":"prevents us from"}
+{"id":"V03-05","level":3,"kind":"word","term":"despite","pos":"전치사","ko":"~에도 불구하고","from":"L03-3","in":"Despite","note":"뒤에 명사나 동명사가 온다"}
+{"id":"V03-06","level":3,"kind":"word","term":"transition","pos":"명사","ko":"전환, 과도기","from":"L03-3","in":"transition"}
+{"id":"V03-07","level":3,"kind":"word","term":"conduct","pos":"동사","ko":"(조사·실험을) 실시하다","from":"L03-4","in":"conducted","note":"conduct a survey: 설문 조사를 실시하다"}
+{"id":"V03-08","level":3,"kind":"word","term":"survey","pos":"명사","ko":"설문 조사","from":"L03-4","in":"survey"}
+{"id":"V03-09","level":3,"kind":"word","term":"reveal","pos":"동사","ko":"드러내다, 밝히다","from":"L03-4","in":"revealed"}
+{"id":"V03-10","level":3,"kind":"word","term":"face","pos":"동사","ko":"(문제에) 직면하다","from":"L03-5","in":"face"}
+{"id":"V03-11","level":3,"kind":"phrase","term":"hand A to B","ko":"A를 B에게 건네다","from":"L03-7","in":"handed the parcel to"}
+{"id":"V03-12","level":3,"kind":"word","term":"parcel","pos":"명사","ko":"소포","from":"L03-7","in":"parcel"}
+{"id":"V03-13","level":3,"kind":"word","term":"book","pos":"동사","ko":"예약하다","from":"L03-8","in":"book"}
+{"id":"V03-14","level":3,"kind":"phrase","term":"in advance","ko":"미리","from":"L03-8","in":"in advance"}
+{"id":"V03-15","level":3,"kind":"word","term":"replace","pos":"동사","ko":"교체하다","from":"L03-9","in":"replaced"}
+{"id":"V03-16","level":3,"kind":"phrase","term":"wake ~ up","ko":"~을 깨우다","from":"L03-10","in":"woke us up"}
+{"id":"V03-17","level":3,"kind":"phrase","term":"as an apology","ko":"사과의 뜻으로","from":"L03-10","in":"as an apology"}

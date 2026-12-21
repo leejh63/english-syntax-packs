@@ -1,0 +1,30 @@
+{"id":"V12-01","level":12,"kind":"phrase","term":"at liberty to do","ko":"~해도 되는, ~할 자유가 있는","from":"L12-1","in":"at liberty to"}
+{"id":"V12-02","level":12,"kind":"word","term":"plead","pos":"동사","ko":"(핑계를) 대다","from":"L12-1","in":"pleaded"}
+{"id":"V12-03","level":12,"kind":"phrase","term":"a prior engagement","ko":"선약","from":"L12-1","in":"a prior engagement"}
+{"id":"V12-04","level":12,"kind":"word","term":"inquiry","pos":"명사","ko":"(공식) 조사","from":"L12-2","in":"inquiry"}
+{"id":"V12-05","level":12,"kind":"phrase","term":"raise the alarm","ko":"위험을 알리다","from":"L12-2","in":"raised the alarm"}
+{"id":"V12-06","level":12,"kind":"phrase","term":"do one's rounds","ko":"순회하다, 회진하다","from":"L12-2","in":"doing their rounds"}
+{"id":"V12-07","level":12,"kind":"word","term":"occasion","pos":"명사","ko":"(~할) 이유, 필요","from":"L12-2","in":"occasion","note":"no occasion to do: ~할 이유가 없음"}
+{"id":"V12-08","level":12,"kind":"phrase","term":"lose sight of ~","ko":"~을 놓치다, 잊다","from":"L12-3","in":"lose sight of"}
+{"id":"V12-09","level":12,"kind":"phrase","term":"make much of ~","ko":"~을 크게 내세우다, 중시하다","from":"L12-3","note":"문장에서는 how much ~ she made of로 쓰였다"}
+{"id":"V12-10","level":12,"kind":"word","term":"overlook","pos":"동사","ko":"간과하다, 못 보고 넘어가다","from":"L12-3","in":"overlooked"}
+{"id":"V12-11","level":12,"kind":"phrase","term":"leave ~ open","ko":"~을 미결로 남겨 두다","from":"L12-4","in":"left open"}
+{"id":"V12-12","level":12,"kind":"phrase","term":"carry out","ko":"수행하다","from":"L12-4","in":"carrying out"}
+{"id":"V12-13","level":12,"kind":"word","term":"lease","pos":"명사","ko":"임대차 계약","from":"L12-4","in":"lease"}
+{"id":"V12-14","level":12,"kind":"word","term":"expressly","pos":"부사","ko":"명시적으로","from":"L12-4","in":"expressly"}
+{"id":"V12-15","level":12,"kind":"word","term":"premises","pos":"명사","ko":"건물과 부지","from":"L12-4","in":"premises","note":"이 뜻으로는 복수형으로 쓴다"}
+{"id":"V12-16","level":12,"kind":"phrase","term":"be disposed to do","ko":"~할 마음이 있다, ~하는 편이다","from":"L12-5","in":"disposed to"}
+{"id":"V12-17","level":12,"kind":"phrase","term":"come off well","ko":"좋게 비치다, 좋은 결과로 끝나다","from":"L12-5","in":"come off well"}
+{"id":"V12-18","level":12,"kind":"phrase","term":"be at pains to do","ko":"~하려고 애쓰다","from":"L12-6","in":"at pains to"}
+{"id":"V12-19","level":12,"kind":"phrase","term":"so much as ~","ko":"~조차","from":"L12-6","in":"so much as","note":"부정의 뜻이 있는 문장에서 쓴다. never so much as seen: 본 적조차 없다"}
+{"id":"V12-20","level":12,"kind":"phrase","term":"make up","ko":"화해하다","from":"L12-7","in":"made up"}
+{"id":"V12-21","level":12,"kind":"word","term":"bear","pos":"동사","ko":"(날짜·서명이) 적혀 있다","from":"L12-7","in":"bears"}
+{"id":"V12-22","level":12,"kind":"word","term":"slight","pos":"명사","ko":"모욕, 무시","from":"L12-7","in":"slight"}
+{"id":"V12-23","level":12,"kind":"phrase","term":"on one's own showing","ko":"본인의 설명대로라면","from":"L12-7","in":"own showing"}
+{"id":"V12-24","level":12,"kind":"phrase","term":"have yet to do","ko":"아직 ~하지 않았다","from":"L12-7","in":"had yet to"}
+{"id":"V12-25","level":12,"kind":"phrase","term":"become of ~","ko":"~이 어떻게 되다","from":"L12-8","in":"become of"}
+{"id":"V12-26","level":12,"kind":"phrase","term":"in doubt","ko":"의심스러운, 불확실한","from":"L12-9","in":"in doubt"}
+{"id":"V12-27","level":12,"kind":"word","term":"academic","pos":"형용사","ko":"실질적인 의미가 없는, 이론상의","from":"L12-9","in":"academic"}
+{"id":"V12-28","level":12,"kind":"phrase","term":"improve on ~","ko":"~보다 나아지다","from":"L12-10","in":"improves on"}
+{"id":"V12-29","level":12,"kind":"phrase","term":"take exception to ~","ko":"~에 이의를 제기하다","from":"L12-10","in":"takes exception to"}
+{"id":"V12-30","level":12,"kind":"word","term":"consult","pos":"동사","ko":"찾아보다, 참고하다","from":"L12-10","in":"consult"}
