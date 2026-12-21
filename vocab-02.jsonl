@@ -12,3 +12,92 @@
 {"id":"V02-12","level":2,"kind":"word","term":"digestion","pos":"명사","ko":"소화","from":"L02-7","in":"digestion"}
 {"id":"V02-13","level":2,"kind":"word","term":"reserve","pos":"동사","ko":"예약하다, (자리를) 따로 잡아 두다","from":"L02-8","in":"reserved","note":"be reserved for ~: ~을 위해 따로 마련되다"}
 {"id":"V02-14","level":2,"kind":"phrase","term":"offer to do","ko":"~하겠다고 나서다","from":"L02-9","in":"offered to"}
+{"id":"V02-15","level":2,"kind":"phrase","term":"above the gate","ko":"출입문 위에서","from":"L02-99","in":"above the gate"}
+{"id":"V02-16","level":2,"kind":"word","term":"lamp","ko":"조명","from":"L02-32","in":"lamp","pos":"명사"}
+{"id":"V02-17","level":2,"kind":"phrase","term":"before dinner","ko":"저녁 식사 전에","from":"L02-93","in":"before dinner"}
+{"id":"V02-18","level":2,"kind":"phrase","term":"under the bench","ko":"벤치 아래에서","from":"L02-85","in":"under the bench"}
+{"id":"V02-19","level":2,"kind":"word","term":"box","ko":"상자","from":"L02-11","in":"box","pos":"명사"}
+{"id":"V02-20","level":2,"kind":"phrase","term":"at the wedding","ko":"결혼식에서","from":"L02-72","in":"at the wedding"}
+{"id":"V02-21","level":2,"kind":"phrase","term":"outside the museum","ko":"박물관 앞에서","from":"L02-34","in":"outside the museum"}
+{"id":"V02-22","level":2,"kind":"word","term":"path","ko":"길","from":"L02-95","in":"path","pos":"명사"}
+{"id":"V02-23","level":2,"kind":"phrase","term":"in the park","ko":"공원에서","from":"L02-48","in":"in the park"}
+{"id":"V02-24","level":2,"kind":"phrase","term":"across the floor","ko":"바닥을 가로질러","from":"L02-63","in":"across the floor"}
+{"id":"V02-25","level":2,"kind":"word","term":"water","ko":"물","from":"L02-45","in":"water","pos":"명사"}
+{"id":"V02-26","level":2,"kind":"phrase","term":"on the train","ko":"기차에서","from":"L02-14","in":"on the train"}
+{"id":"V02-27","level":2,"kind":"phrase","term":"during the movie","ko":"영화 상영 중에","from":"L02-35","in":"during the movie"}
+{"id":"V02-28","level":2,"kind":"word","term":"milk","ko":"우유","from":"L02-75","in":"milk","pos":"명사"}
+{"id":"V02-29","level":2,"kind":"phrase","term":"for lunch","ko":"점심으로","from":"L02-16","in":"for lunch"}
+{"id":"V02-30","level":2,"kind":"phrase","term":"behind the trees","ko":"나무 뒤로","from":"L02-52","in":"behind the trees"}
+{"id":"V02-31","level":2,"kind":"word","term":"room","ko":"방","from":"L02-76","in":"room","pos":"명사"}
+{"id":"V02-32","level":2,"kind":"word","term":"ticket","ko":"표","from":"L02-55","in":"ticket","pos":"명사"}
+{"id":"V02-33","level":2,"kind":"phrase","term":"along the fence","ko":"울타리를 따라","from":"L02-100","in":"along the fence"}
+{"id":"V02-34","level":2,"kind":"word","term":"cake","ko":"케이크","from":"L02-82","in":"cake","pos":"명사"}
+{"id":"V02-35","level":2,"kind":"phrase","term":"last Friday","ko":"지난 금요일에","from":"L02-61","in":"last Friday"}
+{"id":"V02-36","level":2,"kind":"phrase","term":"after the goal","ko":"골이 터진 뒤","from":"L02-92","in":"after the goal"}
+{"id":"V02-37","level":2,"kind":"word","term":"bread","ko":"빵","from":"L02-47","in":"bread","pos":"명사"}
+{"id":"V02-38","level":2,"kind":"phrase","term":"by accident","ko":"실수로","from":"L02-59","in":"by accident"}
+{"id":"V02-39","level":2,"kind":"phrase","term":"in the sun","ko":"햇볕에","from":"L02-28","in":"in the sun"}
+{"id":"V02-40","level":2,"kind":"word","term":"bag","ko":"가방","from":"L02-18","in":"bag","pos":"명사"}
+{"id":"V02-41","level":2,"kind":"phrase","term":"before bed","ko":"잠자리에 들기 전에","from":"L02-21","in":"before bed"}
+{"id":"V02-42","level":2,"kind":"phrase","term":"near the shore","ko":"해안 근처에서","from":"L02-58","in":"near the shore"}
+{"id":"V02-43","level":2,"kind":"word","term":"garden","ko":"정원","from":"L02-84","in":"garden","pos":"명사"}
+{"id":"V02-44","level":2,"kind":"phrase","term":"in ten minutes","ko":"십 분 만에","from":"L02-49","in":"in ten minutes"}
+{"id":"V02-45","level":2,"kind":"phrase","term":"on the roof","ko":"지붕 위에","from":"L02-24","in":"on the roof"}
+{"id":"V02-46","level":2,"kind":"word","term":"seat","ko":"좌석","from":"L02-53","in":"seat","pos":"명사"}
+{"id":"V02-47","level":2,"kind":"phrase","term":"by phone","ko":"전화로","from":"L02-38","in":"by phone"}
+{"id":"V02-48","level":2,"kind":"phrase","term":"inside my bag","ko":"가방 안에서","from":"L02-50","in":"inside my bag"}
+{"id":"V02-49","level":2,"kind":"word","term":"shop","ko":"가게","from":"L02-26","in":"shop","pos":"명사"}
+{"id":"V02-50","level":2,"kind":"phrase","term":"at home","ko":"집에서","from":"L02-77","in":"at home"}
+{"id":"V02-51","level":2,"kind":"phrase","term":"at noon","ko":"정오에","from":"L02-51","in":"at noon"}
+{"id":"V02-52","level":2,"kind":"word","term":"road","ko":"도로","from":"L02-44","in":"road","pos":"명사"}
+{"id":"V02-53","level":2,"kind":"phrase","term":"on the stairs","ko":"계단에서","from":"L02-56","in":"on the stairs"}
+{"id":"V02-54","level":2,"kind":"phrase","term":"before sunrise","ko":"해 뜨기 전에","from":"L02-46","in":"before sunrise"}
+{"id":"V02-55","level":2,"kind":"word","term":"key","ko":"열쇠","from":"L02-17","in":"key","pos":"명사"}
+{"id":"V02-56","level":2,"kind":"phrase","term":"last summer","ko":"지난여름에","from":"L02-33","in":"last summer"}
+{"id":"V02-57","level":2,"kind":"phrase","term":"after dark","ko":"날이 저문 뒤","from":"L02-60","in":"after dark"}
+{"id":"V02-58","level":2,"kind":"word","term":"towel","ko":"수건","from":"L02-86","in":"towel","pos":"명사"}
+{"id":"V02-59","level":2,"kind":"phrase","term":"in a studio","ko":"스튜디오에서","from":"L02-65","in":"in a studio"}
+{"id":"V02-60","level":2,"kind":"phrase","term":"above our heads","ko":"머리 위에서","from":"L02-88","in":"above our heads"}
+{"id":"V02-61","level":2,"kind":"word","term":"sauce","ko":"소스","from":"L02-39","in":"sauce","pos":"명사"}
+{"id":"V02-62","level":2,"kind":"phrase","term":"from a friend","ko":"친구에게서","from":"L02-69","in":"from a friend"}
+{"id":"V02-63","level":2,"kind":"phrase","term":"all night","ko":"밤새","from":"L02-43","in":"all night"}
+{"id":"V02-64","level":2,"kind":"word","term":"jacket","ko":"재킷","from":"L02-67","in":"jacket","pos":"명사"}
+{"id":"V02-65","level":2,"kind":"phrase","term":"this morning","ko":"오늘 아침에","from":"L02-40","in":"this morning"}
+{"id":"V02-66","level":2,"kind":"phrase","term":"in the breeze","ko":"산들바람에","from":"L02-30","in":"in the breeze"}
+{"id":"V02-67","level":2,"kind":"word","term":"dress","ko":"드레스","from":"L02-96","in":"dress","pos":"명사"}
+{"id":"V02-68","level":2,"kind":"phrase","term":"by hand","ko":"손으로","from":"L02-22","in":"by hand"}
+{"id":"V02-69","level":2,"kind":"phrase","term":"beneath our feet","ko":"발밑에서","from":"L02-90","in":"beneath our feet"}
+{"id":"V02-70","level":2,"kind":"word","term":"floor","ko":"바닥","from":"L02-20","in":"floor","pos":"명사"}
+{"id":"V02-71","level":2,"kind":"phrase","term":"before dawn","ko":"동트기 전에","from":"L02-36","in":"before dawn"}
+{"id":"V02-72","level":2,"kind":"phrase","term":"behind the sofa","ko":"소파 뒤에서","from":"L02-98","in":"behind the sofa"}
+{"id":"V02-73","level":2,"kind":"word","term":"beach","ko":"해변","from":"L02-12","in":"beach","pos":"명사"}
+{"id":"V02-74","level":2,"kind":"phrase","term":"behind the curtains","ko":"커튼 뒤에","from":"L02-81","in":"behind the curtains"}
+{"id":"V02-75","level":2,"kind":"phrase","term":"during the night","ko":"밤사이에","from":"L02-87","in":"during the night"}
+{"id":"V02-76","level":2,"kind":"word","term":"cave","ko":"동굴","from":"L02-80","in":"cave","pos":"명사"}
+{"id":"V02-77","level":2,"kind":"phrase","term":"ahead of schedule","ko":"예정보다 일찍","from":"L02-15","in":"ahead of schedule"}
+{"id":"V02-78","level":2,"kind":"phrase","term":"from the yard","ko":"마당에서","from":"L02-91","in":"from the yard"}
+{"id":"V02-79","level":2,"kind":"word","term":"wall","ko":"벽","from":"L02-74","in":"wall","pos":"명사"}
+{"id":"V02-80","level":2,"kind":"phrase","term":"from a magazine","ko":"잡지에서","from":"L02-13","in":"from a magazine"}
+{"id":"V02-81","level":2,"kind":"phrase","term":"on the wet tiles","ko":"젖은 타일 위에서","from":"L02-31","in":"on the wet tiles"}
+{"id":"V02-82","level":2,"kind":"word","term":"knife","ko":"칼","from":"L02-54","in":"knife","pos":"명사"}
+{"id":"V02-83","level":2,"kind":"phrase","term":"on stage","ko":"무대에서","from":"L02-97","in":"on stage"}
+{"id":"V02-84","level":2,"kind":"phrase","term":"at the end","ko":"마지막에","from":"L02-25","in":"at the end"}
+{"id":"V02-85","level":2,"kind":"word","term":"bench","ko":"벤치","from":"L02-66","in":"bench","pos":"명사"}
+{"id":"V02-86","level":2,"kind":"word","term":"poem","ko":"시","from":"L02-19","in":"poem","pos":"명사"}
+{"id":"V02-87","level":2,"kind":"phrase","term":"at the joke","ko":"농담을 듣고","from":"L02-42","in":"at the joke"}
+{"id":"V02-88","level":2,"kind":"word","term":"painting","ko":"그림","from":"L02-73","in":"painting","pos":"명사"}
+{"id":"V02-89","level":2,"kind":"phrase","term":"in color","ko":"컬러로","from":"L02-27","in":"in color"}
+{"id":"V02-90","level":2,"kind":"phrase","term":"over the city","ko":"도시 상공에서","from":"L02-68","in":"over the city"}
+{"id":"V02-91","level":2,"kind":"word","term":"tea","ko":"차","from":"L02-29","in":"tea","pos":"명사"}
+{"id":"V02-92","level":2,"kind":"phrase","term":"with a spare key","ko":"여분의 열쇠로","from":"L02-83","in":"with a spare key"}
+{"id":"V02-93","level":2,"kind":"phrase","term":"for the camera","ko":"카메라를 향해","from":"L02-37","in":"for the camera"}
+{"id":"V02-94","level":2,"kind":"phrase","term":"from scrap wood","ko":"자투리 나무로","from":"L02-89","in":"from scrap wood"}
+{"id":"V02-95","level":2,"kind":"phrase","term":"throughout the afternoon","ko":"오후 내내","from":"L02-94","in":"throughout the afternoon"}
+{"id":"V02-96","level":2,"kind":"word","term":"hill","ko":"언덕","from":"L02-41","in":"hill","pos":"명사"}
+{"id":"V02-97","level":2,"kind":"phrase","term":"for the party","ko":"파티를 위해","from":"L02-79","in":"for the party"}
+{"id":"V02-98","level":2,"kind":"phrase","term":"during the storm","ko":"폭풍이 몰아치는 동안","from":"L02-23","in":"during the storm"}
+{"id":"V02-99","level":2,"kind":"word","term":"pool","ko":"수영장","from":"L02-64","in":"pool","pos":"명사"}
+{"id":"V02-100","level":2,"kind":"phrase","term":"the next day","ko":"이튿날에","from":"L02-70","in":"the next day"}
+{"id":"V02-101","level":2,"kind":"phrase","term":"without a sound","ko":"소리 없이","from":"L02-78","in":"without a sound"}
+{"id":"V02-102","level":2,"kind":"word","term":"piano","ko":"피아노","from":"L02-62","in":"piano","pos":"명사"}
+{"id":"V02-103","level":2,"kind":"phrase","term":"from memory","ko":"기억을 더듬어","from":"L02-71","in":"from memory"}

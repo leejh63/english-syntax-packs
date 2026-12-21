@@ -28,3 +28,201 @@
 {"id":"V12-28","level":12,"kind":"phrase","term":"improve on ~","ko":"~보다 나아지다","from":"L12-10","in":"improves on"}
 {"id":"V12-29","level":12,"kind":"phrase","term":"take exception to ~","ko":"~에 이의를 제기하다","from":"L12-10","in":"takes exception to"}
 {"id":"V12-30","level":12,"kind":"word","term":"consult","pos":"동사","ko":"찾아보다, 참고하다","from":"L12-10","in":"consult"}
+{"id":"V12-31","level":12,"kind":"word","term":"appendix","ko":"부록","from":"L12-11","in":"appendices","pos":"명사"}
+{"id":"V12-32","level":12,"kind":"word","term":"estimate","ko":"추정치","from":"L12-11","in":"estimates","pos":"명사"}
+{"id":"V12-33","level":12,"kind":"word","term":"total","ko":"합계","from":"L12-11","in":"totals","pos":"명사"}
+{"id":"V12-34","level":12,"kind":"word","term":"unremarkable","ko":"특별할 것 없는","from":"L12-12","in":"unremarkable","pos":"형용사"}
+{"id":"V12-35","level":12,"kind":"word","term":"insurance","ko":"보험","from":"L12-12","in":"insurance","pos":"명사"}
+{"id":"V12-36","level":12,"kind":"word","term":"withdraw","ko":"회수하다","from":"L12-12","in":"withdrew","pos":"동사"}
+{"id":"V12-37","level":12,"kind":"word","term":"suppress","ko":"숨기다","from":"L12-13","in":"suppressing","pos":"동사"}
+{"id":"V12-38","level":12,"kind":"word","term":"ticket","ko":"표","from":"L12-13","in":"ticket","pos":"명사"}
+{"id":"V12-39","level":12,"kind":"word","term":"row","ko":"줄","from":"L12-13","in":"rows","pos":"명사"}
+{"id":"V12-40","level":12,"kind":"word","term":"contradict","ko":"반박하다","from":"L12-14","in":"contradict","pos":"동사"}
+{"id":"V12-41","level":12,"kind":"word","term":"debate","ko":"토론","from":"L12-14","in":"debate","pos":"명사"}
+{"id":"V12-42","level":12,"kind":"word","term":"disagree","ko":"반대하다","from":"L12-14","in":"disagree","pos":"동사"}
+{"id":"V12-43","level":12,"kind":"word","term":"forthcoming","ko":"선뜻 나오는","from":"L12-15","in":"forthcoming","pos":"형용사"}
+{"id":"V12-44","level":12,"kind":"word","term":"recover","ko":"회복하다","from":"L12-15","in":"recovered","pos":"동사"}
+{"id":"V12-45","level":12,"kind":"word","term":"discontinue","ko":"중단하다","from":"L12-15","in":"discontinued","pos":"동사"}
+{"id":"V12-46","level":12,"kind":"phrase","term":"count on","ko":"기대하다","from":"L12-16","in":"counted on"}
+{"id":"V12-47","level":12,"kind":"phrase","term":"dry up","ko":"말라가다","from":"L12-16","in":"drying up"}
+{"id":"V12-48","level":12,"kind":"word","term":"nest","ko":"둥지를 틀다","from":"L12-16","in":"nested","pos":"동사"}
+{"id":"V12-49","level":12,"kind":"word","term":"assent","ko":"동의하다","from":"L12-17","in":"assent","pos":"동사"}
+{"id":"V12-50","level":12,"kind":"word","term":"freeze","ko":"동결하다","from":"L12-17","in":"frozen","pos":"동사"}
+{"id":"V12-51","level":12,"kind":"word","term":"triple","ko":"세 배가 되다","from":"L12-17","in":"tripled","pos":"동사"}
+{"id":"V12-52","level":12,"kind":"phrase","term":"go to such lengths","ko":"그토록 애쓰다","from":"L12-18","in":"gone to such lengths"}
+{"id":"V12-53","level":12,"kind":"word","term":"rehearsal","ko":"리허설","from":"L12-18","in":"rehearsal","pos":"명사"}
+{"id":"V12-54","level":12,"kind":"word","term":"skip","ko":"거르다","from":"L12-18","in":"skipped","pos":"동사"}
+{"id":"V12-55","level":12,"kind":"phrase","term":"in favor of","ko":"~을 택하여","from":"L12-19","in":"in favor of"}
+{"id":"V12-56","level":12,"kind":"word","term":"trip","ko":"여행","from":"L12-19","in":"trip","pos":"명사"}
+{"id":"V12-57","level":12,"kind":"word","term":"fortune","ko":"거금","from":"L12-19","in":"fortune","pos":"명사"}
+{"id":"V12-58","level":12,"kind":"word","term":"discreet","ko":"신중한","from":"L12-20","in":"discreet","pos":"형용사"}
+{"id":"V12-59","level":12,"kind":"word","term":"jury","ko":"배심원단","from":"L12-20","in":"jury","pos":"명사"}
+{"id":"V12-60","level":12,"kind":"word","term":"trial","ko":"재판","from":"L12-20","in":"trial","pos":"명사"}
+{"id":"V12-61","level":12,"kind":"word","term":"spare","ko":"수고를 덜어 주다","from":"L12-21","in":"spared","pos":"동사"}
+{"id":"V12-62","level":12,"kind":"word","term":"surprise","ko":"뜻밖의 일","from":"L12-21","in":"surprise","pos":"명사"}
+{"id":"V12-63","level":12,"kind":"word","term":"bride","ko":"신부","from":"L12-21","in":"bride","pos":"명사"}
+{"id":"V12-64","level":12,"kind":"word","term":"plausibility","ko":"그럴듯함","from":"L12-22","in":"plausibility","pos":"명사"}
+{"id":"V12-65","level":12,"kind":"word","term":"privacy","ko":"사생활","from":"L12-22","in":"privacy","pos":"명사"}
+{"id":"V12-66","level":12,"kind":"word","term":"footpath","ko":"보행로","from":"L12-22","in":"footpath","pos":"명사"}
+{"id":"V12-67","level":12,"kind":"word","term":"ingenuity","ko":"기발한 솜씨","from":"L12-23","in":"ingenuity","pos":"명사"}
+{"id":"V12-68","level":12,"kind":"word","term":"meal","ko":"식사","from":"L12-23","in":"meals","pos":"명사"}
+{"id":"V12-69","level":12,"kind":"word","term":"queue","ko":"줄","from":"L12-23","in":"queue","pos":"명사"}
+{"id":"V12-70","level":12,"kind":"word","term":"speculate","ko":"추측하다","from":"L12-24","in":"speculate","pos":"동사"}
+{"id":"V12-71","level":12,"kind":"word","term":"spot","ko":"발견하다","from":"L12-24","in":"spotted","pos":"동사"}
+{"id":"V12-72","level":12,"kind":"word","term":"alarm","ko":"경보","from":"L12-24","in":"alarm","pos":"명사"}
+{"id":"V12-73","level":12,"kind":"word","term":"consign","ko":"떠넘기다","from":"L12-25","in":"consign","pos":"동사"}
+{"id":"V12-74","level":12,"kind":"word","term":"bare","ko":"텅 빈","from":"L12-25","in":"bare","pos":"형용사"}
+{"id":"V12-75","level":12,"kind":"word","term":"elsewhere","ko":"다른 곳으로","from":"L12-25","in":"elsewhere","pos":"부사"}
+{"id":"V12-76","level":12,"kind":"word","term":"latitude","ko":"허용 범위","from":"L12-26","in":"latitude","pos":"명사"}
+{"id":"V12-77","level":12,"kind":"word","term":"talent","ko":"인재","from":"L12-26","in":"talent","pos":"명사"}
+{"id":"V12-78","level":12,"kind":"word","term":"abroad","ko":"해외","from":"L12-26","in":"abroad","pos":"부사"}
+{"id":"V12-79","level":12,"kind":"word","term":"studiously","ko":"의도적으로","from":"L12-27","in":"studiously","pos":"부사"}
+{"id":"V12-80","level":12,"kind":"word","term":"translate","ko":"번역하다","from":"L12-27","in":"translated","pos":"동사"}
+{"id":"V12-81","level":12,"kind":"word","term":"original","ko":"원본","from":"L12-27","in":"originals","pos":"명사"}
+{"id":"V12-82","level":12,"kind":"phrase","term":"be called upon to do","ko":"~하도록 요청받다","from":"L12-28","in":"called upon"}
+{"id":"V12-83","level":12,"kind":"word","term":"name","ko":"이름을 붙이다","from":"L12-28","in":"named","pos":"동사"}
+{"id":"V12-84","level":12,"kind":"word","term":"map","ko":"지도","from":"L12-28","in":"maps","pos":"명사"}
+{"id":"V12-85","level":12,"kind":"word","term":"anonymous","ko":"익명의","from":"L12-29","in":"anonymous","pos":"형용사"}
+{"id":"V12-86","level":12,"kind":"word","term":"manuscript","ko":"원고","from":"L12-29","in":"manuscript","pos":"명사"}
+{"id":"V12-87","level":12,"kind":"word","term":"secret","ko":"비밀인","from":"L12-30","in":"secret","pos":"형용사"}
+{"id":"V12-88","level":12,"kind":"word","term":"ballot","ko":"투표용지","from":"L12-30","in":"ballot","pos":"명사"}
+{"id":"V12-89","level":12,"kind":"word","term":"run","ko":"공연이 이어지다","from":"L12-31","in":"ran","pos":"동사"}
+{"id":"V12-90","level":12,"kind":"word","term":"act","ko":"막","from":"L12-31","in":"act","pos":"명사"}
+{"id":"V12-91","level":12,"kind":"word","term":"unsigned","ko":"서명 없는","from":"L12-32","in":"unsigned","pos":"형용사"}
+{"id":"V12-92","level":12,"kind":"word","term":"varnish","ko":"니스","from":"L12-32","in":"varnish","pos":"명사"}
+{"id":"V12-93","level":12,"kind":"word","term":"learn","ko":"배우다","from":"L12-33","in":"learned","pos":"동사"}
+{"id":"V12-94","level":12,"kind":"word","term":"own","ko":"소유하다","from":"L12-33","in":"owned","pos":"동사"}
+{"id":"V12-95","level":12,"kind":"word","term":"painter","ko":"화가","from":"L12-34","in":"painter","pos":"명사"}
+{"id":"V12-96","level":12,"kind":"word","term":"technique","ko":"기법","from":"L12-34","in":"technique","pos":"명사"}
+{"id":"V12-97","level":12,"kind":"word","term":"self-sufficient","ko":"자급자족하는","from":"L12-35","in":"self-sufficient","pos":"형용사"}
+{"id":"V12-98","level":12,"kind":"word","term":"groceries","ko":"식료품","from":"L12-35","in":"groceries","pos":"명사"}
+{"id":"V12-99","level":12,"kind":"word","term":"household","ko":"가구","from":"L12-36","in":"household","pos":"명사"}
+{"id":"V12-100","level":12,"kind":"word","term":"renter","ko":"세입자","from":"L12-36","in":"renters","pos":"명사"}
+{"id":"V12-101","level":12,"kind":"word","term":"ferry","ko":"여객선","from":"L12-37","in":"ferry","pos":"명사"}
+{"id":"V12-102","level":12,"kind":"word","term":"sunset","ko":"일몰","from":"L12-37","in":"sunset","pos":"명사"}
+{"id":"V12-103","level":12,"kind":"word","term":"judge","ko":"판사","from":"L12-38","in":"judge","pos":"명사"}
+{"id":"V12-104","level":12,"kind":"word","term":"initials","ko":"이니셜","from":"L12-38","in":"initials","pos":"명사"}
+{"id":"V12-105","level":12,"kind":"word","term":"copyright","ko":"저작권","from":"L12-39","in":"copyright","pos":"명사"}
+{"id":"V12-106","level":12,"kind":"word","term":"hit","ko":"인기작","from":"L12-39","in":"hit","pos":"명사"}
+{"id":"V12-107","level":12,"kind":"phrase","term":"lead actor","ko":"주연 배우","from":"L12-40","in":"lead actor"}
+{"id":"V12-108","level":12,"kind":"word","term":"matinee","ko":"낮 공연","from":"L12-40","in":"matinee","pos":"명사"}
+{"id":"V12-109","level":12,"kind":"word","term":"thin","ko":"얇은","from":"L12-41","in":"thin","pos":"형용사"}
+{"id":"V12-110","level":12,"kind":"word","term":"hear","ko":"듣다","from":"L12-41","in":"heard","pos":"동사"}
+{"id":"V12-111","level":12,"kind":"word","term":"sunrise","ko":"일출","from":"L12-42","in":"sunrise","pos":"명사"}
+{"id":"V12-112","level":12,"kind":"phrase","term":"night shift","ko":"야간 근무조","from":"L12-42","in":"night shift"}
+{"id":"V12-113","level":12,"kind":"word","term":"gate","ko":"대문","from":"L12-43","in":"gate","pos":"명사"}
+{"id":"V12-114","level":12,"kind":"word","term":"courier","ko":"택배 기사","from":"L12-43","in":"courier","pos":"명사"}
+{"id":"V12-115","level":12,"kind":"word","term":"thriving","ko":"번창하는","from":"L12-44","in":"thriving","pos":"형용사"}
+{"id":"V12-116","level":12,"kind":"word","term":"grocer","ko":"식료품상","from":"L12-44","in":"grocer","pos":"명사"}
+{"id":"V12-117","level":12,"kind":"word","term":"border","ko":"국경","from":"L12-45","in":"border","pos":"명사"}
+{"id":"V12-118","level":12,"kind":"word","term":"convoy","ko":"차량 행렬","from":"L12-45","in":"convoy","pos":"명사"}
+{"id":"V12-119","level":12,"kind":"word","term":"shop","ko":"가게","from":"L12-46","in":"shop","pos":"명사"}
+{"id":"V12-120","level":12,"kind":"word","term":"owner","ko":"소유주","from":"L12-46","in":"owner","pos":"명사"}
+{"id":"V12-121","level":12,"kind":"word","term":"projector","ko":"영사기","from":"L12-47","in":"projector","pos":"명사"}
+{"id":"V12-122","level":12,"kind":"word","term":"blackboard","ko":"칠판","from":"L12-47","in":"blackboard","pos":"명사"}
+{"id":"V12-123","level":12,"kind":"word","term":"factory","ko":"공장","from":"L12-48","in":"factory","pos":"명사"}
+{"id":"V12-124","level":12,"kind":"word","term":"midnight","ko":"자정","from":"L12-48","in":"midnight","pos":"명사"}
+{"id":"V12-125","level":12,"kind":"word","term":"fade","ko":"바래다","from":"L12-49","in":"faded","pos":"동사"}
+{"id":"V12-126","level":12,"kind":"word","term":"legible","ko":"읽을 수 있는","from":"L12-49","in":"legible","pos":"형용사"}
+{"id":"V12-127","level":12,"kind":"word","term":"disband","ko":"해산하다","from":"L12-50","in":"disbanded","pos":"동사"}
+{"id":"V12-128","level":12,"kind":"word","term":"member","ko":"구성원","from":"L12-50","in":"members","pos":"명사"}
+{"id":"V12-129","level":12,"kind":"word","term":"spend","ko":"보내다","from":"L12-51","in":"spent","pos":"동사"}
+{"id":"V12-130","level":12,"kind":"word","term":"unharmed","ko":"다치지 않은","from":"L12-51","in":"unharmed","pos":"형용사"}
+{"id":"V12-131","level":12,"kind":"word","term":"publicity","ko":"세간의 관심","from":"L12-52","in":"publicity","pos":"명사"}
+{"id":"V12-132","level":12,"kind":"word","term":"publicist","ko":"홍보 담당자","from":"L12-52","in":"publicists","pos":"명사"}
+{"id":"V12-133","level":12,"kind":"word","term":"vote","ko":"표결","from":"L12-53","in":"vote","pos":"명사"}
+{"id":"V12-134","level":12,"kind":"phrase","term":"deciding vote","ko":"결정표","from":"L12-53","in":"deciding vote"}
+{"id":"V12-135","level":12,"kind":"word","term":"signature","ko":"서명","from":"L12-54","in":"signature","pos":"명사"}
+{"id":"V12-136","level":12,"kind":"word","term":"publish","ko":"게재하다","from":"L12-54","in":"publish","pos":"동사"}
+{"id":"V12-137","level":12,"kind":"word","term":"palace","ko":"궁전","from":"L12-55","in":"palace","pos":"명사"}
+{"id":"V12-138","level":12,"kind":"word","term":"envelope","ko":"봉투","from":"L12-55","in":"envelope","pos":"명사"}
+{"id":"V12-139","level":12,"kind":"phrase","term":"prior knowledge","ko":"사전 지식","from":"L12-56","in":"prior knowledge"}
+{"id":"V12-140","level":12,"kind":"word","term":"calculus","ko":"미적분학","from":"L12-56","in":"calculus","pos":"명사"}
+{"id":"V12-141","level":12,"kind":"word","term":"candidate","ko":"후보자","from":"L12-57","in":"candidates","pos":"명사"}
+{"id":"V12-142","level":12,"kind":"word","term":"appear","ko":"출연하다","from":"L12-57","in":"appeared","pos":"동사"}
+{"id":"V12-143","level":12,"kind":"word","term":"permanent","ko":"영구적인","from":"L12-58","in":"permanent","pos":"형용사"}
+{"id":"V12-144","level":12,"kind":"word","term":"builder","ko":"시공업자","from":"L12-58","in":"builders","pos":"명사"}
+{"id":"V12-145","level":12,"kind":"word","term":"heating","ko":"난방","from":"L12-59","in":"heating","pos":"명사"}
+{"id":"V12-146","level":12,"kind":"word","term":"audience","ko":"관객","from":"L12-59","in":"audience","pos":"명사"}
+{"id":"V12-147","level":12,"kind":"word","term":"van","ko":"승합차","from":"L12-60","in":"van","pos":"명사"}
+{"id":"V12-148","level":12,"kind":"word","term":"vehicle","ko":"차량","from":"L12-60","in":"vehicle","pos":"명사"}
+{"id":"V12-149","level":12,"kind":"word","term":"barn","ko":"헛간","from":"L12-61","in":"barn","pos":"명사"}
+{"id":"V12-150","level":12,"kind":"word","term":"rebuild","ko":"다시 짓다","from":"L12-61","in":"rebuild","pos":"동사"}
+{"id":"V12-151","level":12,"kind":"word","term":"island","ko":"섬","from":"L12-62","in":"island","pos":"명사"}
+{"id":"V12-152","level":12,"kind":"word","term":"chart","ko":"해도","from":"L12-62","in":"charts","pos":"명사"}
+{"id":"V12-153","level":12,"kind":"word","term":"ban","ko":"금지하다","from":"L12-63","in":"banned","pos":"동사"}
+{"id":"V12-154","level":12,"kind":"word","term":"script","ko":"대본","from":"L12-63","in":"script","pos":"명사"}
+{"id":"V12-155","level":12,"kind":"word","term":"market","ko":"시장","from":"L12-64","in":"market","pos":"명사"}
+{"id":"V12-156","level":12,"kind":"word","term":"menu","ko":"메뉴","from":"L12-64","in":"menu","pos":"명사"}
+{"id":"V12-157","level":12,"kind":"word","term":"spontaneous","ko":"즉흥적인","from":"L12-65","in":"spontaneous","pos":"형용사"}
+{"id":"V12-158","level":12,"kind":"word","term":"archive","ko":"기록 보관소","from":"L12-65","in":"archive","pos":"명사"}
+{"id":"V12-159","level":12,"kind":"word","term":"input","ko":"의견","from":"L12-66","in":"input","pos":"명사"}
+{"id":"V12-160","level":12,"kind":"word","term":"hearing","ko":"공청회","from":"L12-66","in":"hearing","pos":"명사"}
+{"id":"V12-161","level":12,"kind":"word","term":"uninhabited","ko":"사람이 살지 않는","from":"L12-67","in":"uninhabited","pos":"형용사"}
+{"id":"V12-162","level":12,"kind":"word","term":"chimney","ko":"굴뚝","from":"L12-67","in":"chimneys","pos":"명사"}
+{"id":"V12-163","level":12,"kind":"word","term":"independent","ko":"독립적인","from":"L12-68","in":"independent","pos":"형용사"}
+{"id":"V12-164","level":12,"kind":"word","term":"headline","ko":"기사 제목","from":"L12-68","in":"headline","pos":"명사"}
+{"id":"V12-165","level":12,"kind":"word","term":"pavement","ko":"포장도로","from":"L12-69","in":"pavement","pos":"명사"}
+{"id":"V12-166","level":12,"kind":"word","term":"footprint","ko":"발자국","from":"L12-69","in":"footprints","pos":"명사"}
+{"id":"V12-167","level":12,"kind":"word","term":"deserted","ko":"인적이 없는","from":"L12-70","in":"deserted","pos":"형용사"}
+{"id":"V12-168","level":12,"kind":"word","term":"ashore","ko":"뭍으로","from":"L12-70","in":"ashore","pos":"부사"}
+{"id":"V12-169","level":12,"kind":"word","term":"paperless","ko":"종이를 쓰지 않는","from":"L12-71","in":"paperless","pos":"형용사"}
+{"id":"V12-170","level":12,"kind":"word","term":"staff","ko":"직원","from":"L12-71","in":"staff","pos":"명사"}
+{"id":"V12-171","level":12,"kind":"word","term":"fire","ko":"화재","from":"L12-72","in":"fire","pos":"명사"}
+{"id":"V12-172","level":12,"kind":"word","term":"shut","ko":"닫힌","from":"L12-72","in":"shut","pos":"형용사"}
+{"id":"V12-173","level":12,"kind":"word","term":"bright","ko":"밝은","from":"L12-73","in":"bright","pos":"형용사"}
+{"id":"V12-174","level":12,"kind":"word","term":"draw","ko":"커튼을 치다","from":"L12-73","in":"drew","pos":"동사"}
+{"id":"V12-175","level":12,"kind":"word","term":"full","ko":"빈자리가 없는","from":"L12-74","in":"full","pos":"형용사"}
+{"id":"V12-176","level":12,"kind":"word","term":"band","ko":"밴드","from":"L12-74","in":"band","pos":"명사"}
+{"id":"V12-177","level":12,"kind":"phrase","term":"go missing","ko":"사라지다","from":"L12-75","in":"went missing"}
+{"id":"V12-178","level":12,"kind":"word","term":"stable","ko":"마구간","from":"L12-75","in":"stable","pos":"명사"}
+{"id":"V12-179","level":12,"kind":"word","term":"attract","ko":"끌어들이다","from":"L12-76","in":"attracted","pos":"동사"}
+{"id":"V12-180","level":12,"kind":"word","term":"lavender","ko":"라벤더","from":"L12-76","in":"lavender","pos":"명사"}
+{"id":"V12-181","level":12,"kind":"word","term":"charity","ko":"자선 단체","from":"L12-77","in":"charity","pos":"명사"}
+{"id":"V12-182","level":12,"kind":"word","term":"salary","ko":"급여","from":"L12-77","in":"salary","pos":"명사"}
+{"id":"V12-183","level":12,"kind":"word","term":"capital","ko":"수도","from":"L12-78","in":"capital","pos":"명사"}
+{"id":"V12-184","level":12,"kind":"word","term":"king","ko":"왕","from":"L12-78","in":"king","pos":"명사"}
+{"id":"V12-185","level":12,"kind":"word","term":"rumor","ko":"소문","from":"L12-79","in":"rumor","pos":"명사"}
+{"id":"V12-186","level":12,"kind":"word","term":"spread","ko":"퍼지다","from":"L12-79","in":"spread","pos":"동사"}
+{"id":"V12-187","level":12,"kind":"word","term":"cargo","ko":"화물","from":"L12-80","in":"cargo","pos":"명사"}
+{"id":"V12-188","level":12,"kind":"word","term":"ship","ko":"선박","from":"L12-80","in":"ship","pos":"명사"}
+{"id":"V12-189","level":12,"kind":"word","term":"discover","ko":"발견하다","from":"L12-81","in":"discovered","pos":"동사"}
+{"id":"V12-190","level":12,"kind":"word","term":"visible","ko":"보이는","from":"L12-81","in":"visible","pos":"형용사"}
+{"id":"V12-191","level":12,"kind":"word","term":"crumble","ko":"부서지다","from":"L12-82","in":"crumbling","pos":"동사"}
+{"id":"V12-192","level":12,"kind":"phrase","term":"back door","ko":"뒷문","from":"L12-82","in":"back door"}
+{"id":"V12-193","level":12,"kind":"word","term":"orchard","ko":"과수원","from":"L12-83","in":"orchard","pos":"명사"}
+{"id":"V12-194","level":12,"kind":"word","term":"pool","ko":"공동으로 모으다","from":"L12-83","in":"pooled","pos":"동사"}
+{"id":"V12-195","level":12,"kind":"phrase","term":"in good faith","ko":"선의로","from":"L12-84","in":"in good faith"}
+{"id":"V12-196","level":12,"kind":"word","term":"false","ko":"가짜의","from":"L12-84","in":"false","pos":"형용사"}
+{"id":"V12-197","level":12,"kind":"word","term":"tide","ko":"조수","from":"L12-85","in":"tide","pos":"명사"}
+{"id":"V12-198","level":12,"kind":"word","term":"abandon","ko":"포기하다","from":"L12-85","in":"abandoned","pos":"동사"}
+{"id":"V12-199","level":12,"kind":"word","term":"message","ko":"메시지","from":"L12-86","in":"message","pos":"명사"}
+{"id":"V12-200","level":12,"kind":"word","term":"recording","ko":"녹음","from":"L12-86","in":"recording","pos":"명사"}
+{"id":"V12-201","level":12,"kind":"word","term":"winner","ko":"우승자","from":"L12-87","in":"winner","pos":"명사"}
+{"id":"V12-202","level":12,"kind":"phrase","term":"in advance","ko":"미리","from":"L12-87","in":"in advance"}
+{"id":"V12-203","level":12,"kind":"word","term":"river","ko":"강","from":"L12-88","in":"river","pos":"명사"}
+{"id":"V12-204","level":12,"kind":"word","term":"mill","ko":"방앗간","from":"L12-88","in":"mill","pos":"명사"}
+{"id":"V12-205","level":12,"kind":"phrase","term":"turn back","ko":"되돌아가다","from":"L12-89","in":"turned back"}
+{"id":"V12-206","level":12,"kind":"word","term":"clear","ko":"맑은","from":"L12-89","in":"clear","pos":"형용사"}
+{"id":"V12-207","level":12,"kind":"word","term":"tunnel","ko":"터널","from":"L12-90","in":"tunnel","pos":"명사"}
+{"id":"V12-208","level":12,"kind":"word","term":"chapel","ko":"예배당","from":"L12-90","in":"chapel","pos":"명사"}
+{"id":"V12-209","level":12,"kind":"word","term":"building","ko":"건물","from":"L12-91","in":"building","pos":"명사"}
+{"id":"V12-210","level":12,"kind":"word","term":"answer","ko":"전화를 받다","from":"L12-91","in":"answered","pos":"동사"}
+{"id":"V12-211","level":12,"kind":"word","term":"zoo","ko":"동물원","from":"L12-92","in":"zoo","pos":"명사"}
+{"id":"V12-212","level":12,"kind":"word","term":"birdseed","ko":"새 모이","from":"L12-92","in":"birdseed","pos":"명사"}
+{"id":"V12-213","level":12,"kind":"word","term":"volunteer","ko":"자원봉사자","from":"L12-93","in":"volunteers","pos":"명사"}
+{"id":"V12-214","level":12,"kind":"word","term":"payroll","ko":"급여 명부","from":"L12-93","in":"payroll","pos":"명사"}
+{"id":"V12-215","level":12,"kind":"word","term":"include","ko":"포함하다","from":"L12-94","in":"included","pos":"동사"}
+{"id":"V12-216","level":12,"kind":"word","term":"renew","ko":"갱신하다","from":"L12-94","in":"renewed","pos":"동사"}
+{"id":"V12-217","level":12,"kind":"word","term":"sentiment","ko":"감상","from":"L12-95","in":"sentiment","pos":"명사"}
+{"id":"V12-218","level":12,"kind":"word","term":"tear","ko":"눈물","from":"L12-95","in":"tears","pos":"명사"}
+{"id":"V12-219","level":12,"kind":"word","term":"crop","ko":"작물","from":"L12-96","in":"crops","pos":"명사"}
+{"id":"V12-220","level":12,"kind":"word","term":"tractor","ko":"트랙터","from":"L12-96","in":"tractor","pos":"명사"}
+{"id":"V12-221","level":12,"kind":"word","term":"hungry","ko":"배고픈","from":"L12-97","in":"hungry","pos":"형용사"}
+{"id":"V12-222","level":12,"kind":"word","term":"useless","ko":"소용없는","from":"L12-97","in":"useless","pos":"형용사"}
+{"id":"V12-223","level":12,"kind":"word","term":"timber","ko":"목재","from":"L12-98","in":"timber","pos":"명사"}
+{"id":"V12-224","level":12,"kind":"word","term":"overseas","ko":"해외","from":"L12-98","in":"overseas","pos":"부사"}
+{"id":"V12-225","level":12,"kind":"word","term":"freezer","ko":"냉동고","from":"L12-99","in":"freezer","pos":"명사"}
+{"id":"V12-226","level":12,"kind":"word","term":"serve","ko":"음식을 내다","from":"L12-99","in":"served","pos":"동사"}
+{"id":"V12-227","level":12,"kind":"word","term":"hesitate","ko":"망설이다","from":"L12-100","in":"hesitated","pos":"동사"}
+{"id":"V12-228","level":12,"kind":"word","term":"question","ko":"질문","from":"L12-100","in":"question","pos":"명사"}

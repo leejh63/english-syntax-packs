@@ -25,3 +25,199 @@
 {"id":"V11-25","level":11,"kind":"word","term":"deed","pos":"명사","ko":"(부동산) 증서","from":"L11-10","in":"deed"}
 {"id":"V11-26","level":11,"kind":"phrase","term":"pin one's hopes on ~","ko":"~에 희망을 걸다","from":"L11-10","in":"pinned their hopes"}
 {"id":"V11-27","level":11,"kind":"word","term":"namely","pos":"부사","ko":"즉","from":"L11-10","in":"namely"}
+{"id":"V11-28","level":11,"kind":"word","term":"unanimity","ko":"의견의 일치","from":"L11-11","in":"unanimity","pos":"명사"}
+{"id":"V11-29","level":11,"kind":"word","term":"silence","ko":"침묵","from":"L11-11","in":"silence","pos":"명사"}
+{"id":"V11-30","level":11,"kind":"word","term":"quiet","ko":"조용한","from":"L11-11","in":"quiet","pos":"형용사"}
+{"id":"V11-31","level":11,"kind":"phrase","term":"pass for","ko":"~로 통하다","from":"L11-12","in":"pass for"}
+{"id":"V11-32","level":11,"kind":"word","term":"diary","ko":"일기","from":"L11-12","in":"diary","pos":"명사"}
+{"id":"V11-33","level":11,"kind":"word","term":"remove","ko":"제거하다","from":"L11-12","in":"removed","pos":"동사"}
+{"id":"V11-34","level":11,"kind":"word","term":"backwards","ko":"거꾸로","from":"L11-13","in":"backwards","pos":"부사"}
+{"id":"V11-35","level":11,"kind":"word","term":"flooded","ko":"침수된","from":"L11-13","in":"flooded","pos":"형용사"}
+{"id":"V11-36","level":11,"kind":"word","term":"detour","ko":"우회로","from":"L11-13","in":"detour","pos":"명사"}
+{"id":"V11-37","level":11,"kind":"word","term":"conviction","ko":"확신","from":"L11-14","in":"conviction","pos":"명사"}
+{"id":"V11-38","level":11,"kind":"word","term":"harmless","ko":"해롭지 않은","from":"L11-14","in":"harmless","pos":"형용사"}
+{"id":"V11-39","level":11,"kind":"word","term":"postman","ko":"우편배달원","from":"L11-14","in":"postman","pos":"명사"}
+{"id":"V11-40","level":11,"kind":"word","term":"narrator","ko":"화자","from":"L11-15","in":"narrator","pos":"명사"}
+{"id":"V11-41","level":11,"kind":"word","term":"library","ko":"도서관","from":"L11-15","in":"library","pos":"명사"}
+{"id":"V11-42","level":11,"kind":"word","term":"visit","ko":"방문","from":"L11-15","in":"visits","pos":"명사"}
+{"id":"V11-43","level":11,"kind":"word","term":"conjecture","ko":"추측","from":"L11-16","in":"conjecture","pos":"명사"}
+{"id":"V11-44","level":11,"kind":"word","term":"invitation","ko":"초대","from":"L11-16","in":"invitation","pos":"명사"}
+{"id":"V11-45","level":11,"kind":"word","term":"accept","ko":"수락하다","from":"L11-16","in":"accepted","pos":"동사"}
+{"id":"V11-46","level":11,"kind":"word","term":"suppress","ko":"감추다","from":"L11-17","in":"suppress","pos":"동사"}
+{"id":"V11-47","level":11,"kind":"word","term":"muddy","ko":"진흙투성이인","from":"L11-17","in":"muddy","pos":"형용사"}
+{"id":"V11-48","level":11,"kind":"word","term":"indoors","ko":"실내에서","from":"L11-17","in":"indoors","pos":"부사"}
+{"id":"V11-49","level":11,"kind":"phrase","term":"at some length","ko":"상당히 길게","from":"L11-18","in":"at some length"}
+{"id":"V11-50","level":11,"kind":"word","term":"uniform","ko":"제복","from":"L11-18","in":"uniform","pos":"명사"}
+{"id":"V11-51","level":11,"kind":"word","term":"vote","ko":"투표하다","from":"L11-18","in":"voted","pos":"동사"}
+{"id":"V11-52","level":11,"kind":"phrase","term":"let slip","ko":"무심코 발설하다","from":"L11-19","in":"let slip"}
+{"id":"V11-53","level":11,"kind":"word","term":"locally","ko":"현지에서","from":"L11-19","in":"locally","pos":"부사"}
+{"id":"V11-54","level":11,"kind":"word","term":"box","ko":"상자","from":"L11-19","in":"boxes","pos":"명사"}
+{"id":"V11-55","level":11,"kind":"phrase","term":"at intervals","ko":"때때로","from":"L11-20","in":"at intervals"}
+{"id":"V11-56","level":11,"kind":"word","term":"pave","ko":"포장하다","from":"L11-20","in":"paved","pos":"동사"}
+{"id":"V11-57","level":11,"kind":"word","term":"quarry","ko":"채석장","from":"L11-20","in":"quarry","pos":"명사"}
+{"id":"V11-58","level":11,"kind":"phrase","term":"in itself","ko":"그 자체로","from":"L11-21","in":"in itself"}
+{"id":"V11-59","level":11,"kind":"phrase","term":"on loan","ko":"빌려온","from":"L11-21","in":"on loan"}
+{"id":"V11-60","level":11,"kind":"phrase","term":"with care","ko":"조심스럽게","from":"L11-21","in":"with care"}
+{"id":"V11-61","level":11,"kind":"word","term":"understatement","ko":"절제된 표현","from":"L11-22","in":"understatement","pos":"명사"}
+{"id":"V11-62","level":11,"kind":"word","term":"handmade","ko":"손으로 만든","from":"L11-22","in":"handmade","pos":"형용사"}
+{"id":"V11-63","level":11,"kind":"word","term":"mechanic","ko":"정비사","from":"L11-22","in":"mechanic","pos":"명사"}
+{"id":"V11-64","level":11,"kind":"word","term":"afterthought","ko":"뒤늦게 떠오른 생각","from":"L11-23","in":"afterthought","pos":"명사"}
+{"id":"V11-65","level":11,"kind":"word","term":"punctuality","ko":"시간 엄수","from":"L11-23","in":"punctuality","pos":"명사"}
+{"id":"V11-66","level":11,"kind":"word","term":"curtain","ko":"무대의 막","from":"L11-23","in":"curtain","pos":"명사"}
+{"id":"V11-67","level":11,"kind":"word","term":"preface","ko":"서문","from":"L11-24","in":"preface","pos":"명사"}
+{"id":"V11-68","level":11,"kind":"word","term":"protect","ko":"보호하다","from":"L11-24","in":"protected","pos":"동사"}
+{"id":"V11-69","level":11,"kind":"word","term":"waste","ko":"폐기물","from":"L11-24","in":"waste","pos":"명사"}
+{"id":"V11-70","level":11,"kind":"word","term":"defense","ko":"변론","from":"L11-25","in":"defense","pos":"명사"}
+{"id":"V11-71","level":11,"kind":"word","term":"quarrel","ko":"다투다","from":"L11-25","in":"quarreled","pos":"동사"}
+{"id":"V11-72","level":11,"kind":"word","term":"fence","ko":"울타리","from":"L11-25","in":"fence","pos":"명사"}
+{"id":"V11-73","level":11,"kind":"word","term":"distinction","ko":"차이","from":"L11-26","in":"distinction","pos":"명사"}
+{"id":"V11-74","level":11,"kind":"word","term":"approve","ko":"승인하다","from":"L11-26","in":"approved","pos":"동사"}
+{"id":"V11-75","level":11,"kind":"word","term":"staircase","ko":"계단","from":"L11-26","in":"staircase","pos":"명사"}
+{"id":"V11-76","level":11,"kind":"phrase","term":"to the effect that","ko":"~라는 취지로","from":"L11-27","in":"to the effect that"}
+{"id":"V11-77","level":11,"kind":"word","term":"switch","ko":"맞바꾸다","from":"L11-27","in":"switched","pos":"동사"}
+{"id":"V11-78","level":11,"kind":"word","term":"grade","ko":"성적","from":"L11-27","in":"grade","pos":"명사"}
+{"id":"V11-79","level":11,"kind":"word","term":"relegate","ko":"밀어내다","from":"L11-28","in":"relegates","pos":"동사"}
+{"id":"V11-80","level":11,"kind":"word","term":"flour","ko":"밀가루","from":"L11-28","in":"flour","pos":"명사"}
+{"id":"V11-81","level":11,"kind":"word","term":"recall","ko":"회수하다","from":"L11-28","in":"recalled","pos":"동사"}
+{"id":"V11-82","level":11,"kind":"word","term":"leak","ko":"새다","from":"L11-29","in":"leaking","pos":"동사"}
+{"id":"V11-83","level":11,"kind":"word","term":"manuscript","ko":"원고","from":"L11-29","in":"manuscripts","pos":"명사"}
+{"id":"V11-84","level":11,"kind":"word","term":"port","ko":"항구","from":"L11-30","in":"port","pos":"명사"}
+{"id":"V11-85","level":11,"kind":"word","term":"voyage","ko":"항해","from":"L11-30","in":"voyage","pos":"명사"}
+{"id":"V11-86","level":11,"kind":"word","term":"overbooked","ko":"예약이 정원을 넘은","from":"L11-31","in":"overbooked","pos":"형용사"}
+{"id":"V11-87","level":11,"kind":"word","term":"voucher","ko":"상품권","from":"L11-31","in":"vouchers","pos":"명사"}
+{"id":"V11-88","level":11,"kind":"word","term":"winter","ko":"겨울","from":"L11-32","in":"winter","pos":"명사"}
+{"id":"V11-89","level":11,"kind":"word","term":"pair","ko":"한 쌍","from":"L11-32","in":"pair","pos":"명사"}
+{"id":"V11-90","level":11,"kind":"word","term":"personal","ko":"개인적인","from":"L11-33","in":"personal","pos":"형용사"}
+{"id":"V11-91","level":11,"kind":"word","term":"letter","ko":"편지","from":"L11-33","in":"letters","pos":"명사"}
+{"id":"V11-92","level":11,"kind":"word","term":"fund","ko":"기금","from":"L11-34","in":"fund","pos":"명사"}
+{"id":"V11-93","level":11,"kind":"word","term":"recipient","ko":"수혜자","from":"L11-34","in":"recipient","pos":"명사"}
+{"id":"V11-94","level":11,"kind":"word","term":"suitcase","ko":"여행 가방","from":"L11-35","in":"suitcase","pos":"명사"}
+{"id":"V11-95","level":11,"kind":"word","term":"passenger","ko":"승객","from":"L11-35","in":"passenger","pos":"명사"}
+{"id":"V11-96","level":11,"kind":"word","term":"shorten","ko":"단축하다","from":"L11-36","in":"shortened","pos":"동사"}
+{"id":"V11-97","level":11,"kind":"word","term":"registration","ko":"등록","from":"L11-36","in":"registration","pos":"명사"}
+{"id":"V11-98","level":11,"kind":"word","term":"optional","ko":"선택적인","from":"L11-37","in":"optional","pos":"형용사"}
+{"id":"V11-99","level":11,"kind":"word","term":"promotion","ko":"승진","from":"L11-37","in":"promotion","pos":"명사"}
+{"id":"V11-100","level":11,"kind":"word","term":"mint","ko":"주조하다","from":"L11-38","in":"minted","pos":"동사"}
+{"id":"V11-101","level":11,"kind":"word","term":"silver","ko":"은","from":"L11-38","in":"silver","pos":"명사"}
+{"id":"V11-102","level":11,"kind":"word","term":"finance","ko":"자금을 대다","from":"L11-39","in":"financed","pos":"동사"}
+{"id":"V11-103","level":11,"kind":"word","term":"loan","ko":"대출","from":"L11-39","in":"loan","pos":"명사"}
+{"id":"V11-104","level":11,"kind":"word","term":"valley","ko":"계곡","from":"L11-40","in":"valley","pos":"명사"}
+{"id":"V11-105","level":11,"kind":"word","term":"hiker","ko":"등산객","from":"L11-40","in":"hikers","pos":"명사"}
+{"id":"V11-106","level":11,"kind":"phrase","term":"take place","ko":"열리다","from":"L11-41","in":"took place"}
+{"id":"V11-107","level":11,"kind":"word","term":"present","ko":"참석한","from":"L11-41","in":"present","pos":"형용사"}
+{"id":"V11-108","level":11,"kind":"word","term":"figure","ko":"수치","from":"L11-42","in":"figures","pos":"명사"}
+{"id":"V11-109","level":11,"kind":"word","term":"statue","ko":"조각상","from":"L11-43","in":"statue","pos":"명사"}
+{"id":"V11-110","level":11,"kind":"word","term":"base","ko":"받침대","from":"L11-43","in":"base","pos":"명사"}
+{"id":"V11-111","level":11,"kind":"word","term":"raw","ko":"익히지 않은","from":"L11-44","in":"raw","pos":"형용사"}
+{"id":"V11-112","level":11,"kind":"word","term":"helping","ko":"음식 한 번 분량","from":"L11-44","in":"helping","pos":"명사"}
+{"id":"V11-113","level":11,"kind":"word","term":"debt","ko":"부채","from":"L11-45","in":"debts","pos":"명사"}
+{"id":"V11-114","level":11,"kind":"word","term":"bank","ko":"은행","from":"L11-45","in":"bank","pos":"명사"}
+{"id":"V11-115","level":11,"kind":"word","term":"icy","ko":"얼어붙은","from":"L11-46","in":"icy","pos":"형용사"}
+{"id":"V11-116","level":11,"kind":"word","term":"race","ko":"경주","from":"L11-46","in":"race","pos":"명사"}
+{"id":"V11-117","level":11,"kind":"word","term":"rent","ko":"임대료","from":"L11-47","in":"rent","pos":"명사"}
+{"id":"V11-118","level":11,"kind":"word","term":"bookstore","ko":"서점","from":"L11-47","in":"bookstore","pos":"명사"}
+{"id":"V11-119","level":11,"kind":"word","term":"treaty","ko":"조약","from":"L11-48","in":"treaty","pos":"명사"}
+{"id":"V11-120","level":11,"kind":"word","term":"concession","ko":"양보","from":"L11-48","in":"concessions","pos":"명사"}
+{"id":"V11-121","level":11,"kind":"word","term":"fold","ko":"폐업하다","from":"L11-49","in":"folded","pos":"동사"}
+{"id":"V11-122","level":11,"kind":"word","term":"sales","ko":"매출","from":"L11-49","in":"sales","pos":"명사"}
+{"id":"V11-123","level":11,"kind":"word","term":"translate","ko":"번역하다","from":"L11-50","in":"translated","pos":"동사"}
+{"id":"V11-124","level":11,"kind":"word","term":"catalogue","ko":"목록","from":"L11-50","in":"catalogue","pos":"명사"}
+{"id":"V11-125","level":11,"kind":"phrase","term":"break down","ko":"고장 나다","from":"L11-51","in":"broken down"}
+{"id":"V11-126","level":11,"kind":"word","term":"downstairs","ko":"아래층에서","from":"L11-51","in":"downstairs","pos":"부사"}
+{"id":"V11-127","level":11,"kind":"phrase","term":"tip off","ko":"귀띔하다","from":"L11-52","in":"tipped off"}
+{"id":"V11-128","level":11,"kind":"word","term":"reporter","ko":"기자","from":"L11-52","in":"reporters","pos":"명사"}
+{"id":"V11-129","level":11,"kind":"word","term":"resign","ko":"사임하다","from":"L11-53","in":"resigned","pos":"동사"}
+{"id":"V11-130","level":11,"kind":"word","term":"captain","ko":"주장","from":"L11-53","in":"captain","pos":"명사"}
+{"id":"V11-131","level":11,"kind":"word","term":"runner","ko":"달리기 선수","from":"L11-54","in":"runner","pos":"명사"}
+{"id":"V11-132","level":11,"kind":"phrase","term":"finish line","ko":"결승선","from":"L11-54","in":"finish line"}
+{"id":"V11-133","level":11,"kind":"phrase","term":"ahead of schedule","ko":"예정보다 빨리","from":"L11-55","in":"ahead of schedule"}
+{"id":"V11-134","level":11,"kind":"word","term":"deadline","ko":"마감일","from":"L11-55","in":"deadline","pos":"명사"}
+{"id":"V11-135","level":11,"kind":"word","term":"drought","ko":"가뭄","from":"L11-56","in":"drought","pos":"명사"}
+{"id":"V11-136","level":11,"kind":"word","term":"well","ko":"우물","from":"L11-56","in":"well","pos":"명사"}
+{"id":"V11-137","level":11,"kind":"word","term":"accessible","ko":"접근 가능한","from":"L11-57","in":"accessible","pos":"형용사"}
+{"id":"V11-138","level":11,"kind":"word","term":"entrance","ko":"입구","from":"L11-57","in":"entrance","pos":"명사"}
+{"id":"V11-139","level":11,"kind":"word","term":"defendant","ko":"피고인","from":"L11-58","in":"defendant","pos":"명사"}
+{"id":"V11-140","level":11,"kind":"word","term":"postpone","ko":"연기하다","from":"L11-58","in":"postponed","pos":"동사"}
+{"id":"V11-141","level":11,"kind":"word","term":"trail","ko":"산길","from":"L11-59","in":"trail","pos":"명사"}
+{"id":"V11-142","level":11,"kind":"phrase","term":"turn back","ko":"되돌아가다","from":"L11-59","in":"turned back"}
+{"id":"V11-143","level":11,"kind":"word","term":"prisoner","ko":"수감자","from":"L11-60","in":"prisoner","pos":"명사"}
+{"id":"V11-144","level":11,"kind":"word","term":"bolt","ko":"빗장을 걸다","from":"L11-60","in":"bolted","pos":"동사"}
+{"id":"V11-145","level":11,"kind":"word","term":"informal","ko":"비공식적인","from":"L11-61","in":"informal","pos":"형용사"}
+{"id":"V11-146","level":11,"kind":"word","term":"clerk","ko":"서기","from":"L11-61","in":"clerk","pos":"명사"}
+{"id":"V11-147","level":11,"kind":"word","term":"simple","ko":"간단한","from":"L11-62","in":"simple","pos":"형용사"}
+{"id":"V11-148","level":11,"kind":"word","term":"exception","ko":"예외","from":"L11-62","in":"exceptions","pos":"명사"}
+{"id":"V11-149","level":11,"kind":"word","term":"accurate","ko":"정확한","from":"L11-63","in":"accurate","pos":"형용사"}
+{"id":"V11-150","level":11,"kind":"word","term":"caretaker","ko":"관리인","from":"L11-63","in":"caretaker","pos":"명사"}
+{"id":"V11-151","level":11,"kind":"word","term":"funding","ko":"자금 지원","from":"L11-64","in":"funding","pos":"명사"}
+{"id":"V11-152","level":11,"kind":"word","term":"organize","ko":"기획하다","from":"L11-64","in":"organized","pos":"동사"}
+{"id":"V11-153","level":11,"kind":"word","term":"direction","ko":"방향","from":"L11-65","in":"direction","pos":"명사"}
+{"id":"V11-154","level":11,"kind":"word","term":"runway","ko":"활주로","from":"L11-65","in":"runway","pos":"명사"}
+{"id":"V11-155","level":11,"kind":"word","term":"train","ko":"열차","from":"L11-66","in":"train","pos":"명사"}
+{"id":"V11-156","level":11,"kind":"word","term":"portrait","ko":"초상화","from":"L11-67","in":"portrait","pos":"명사"}
+{"id":"V11-157","level":11,"kind":"word","term":"sitter","ko":"초상화의 모델","from":"L11-67","in":"sitter","pos":"명사"}
+{"id":"V11-158","level":11,"kind":"word","term":"backstage","ko":"무대 뒤에","from":"L11-68","in":"backstage","pos":"부사"}
+{"id":"V11-159","level":11,"kind":"word","term":"audience","ko":"관객","from":"L11-68","in":"audience","pos":"명사"}
+{"id":"V11-160","level":11,"kind":"word","term":"motorway","ko":"고속도로","from":"L11-69","in":"motorway","pos":"명사"}
+{"id":"V11-161","level":11,"kind":"word","term":"lorry","ko":"트럭","from":"L11-69","in":"lorries","pos":"명사"}
+{"id":"V11-162","level":11,"kind":"word","term":"parking","ko":"주차","from":"L11-70","in":"parking","pos":"명사"}
+{"id":"V11-163","level":11,"kind":"word","term":"driver","ko":"운전자","from":"L11-70","in":"drivers","pos":"명사"}
+{"id":"V11-164","level":11,"kind":"word","term":"coincide","ko":"겹치다","from":"L11-71","in":"coincided","pos":"동사"}
+{"id":"V11-165","level":11,"kind":"word","term":"book","ko":"예약하다","from":"L11-71","in":"booked","pos":"동사"}
+{"id":"V11-166","level":11,"kind":"word","term":"dead","ko":"다 닳은","from":"L11-72","in":"dead","pos":"형용사"}
+{"id":"V11-167","level":11,"kind":"word","term":"silent","ko":"조용한","from":"L11-72","in":"silent","pos":"형용사"}
+{"id":"V11-168","level":11,"kind":"word","term":"fully","ko":"완전히","from":"L11-73","in":"fully","pos":"부사"}
+{"id":"V11-169","level":11,"kind":"word","term":"choice","ko":"선택","from":"L11-73","in":"choice","pos":"명사"}
+{"id":"V11-170","level":11,"kind":"word","term":"overtime","ko":"초과근무","from":"L11-74","in":"overtime","pos":"명사"}
+{"id":"V11-171","level":11,"kind":"word","term":"work","ko":"일감","from":"L11-74","in":"work","pos":"명사"}
+{"id":"V11-172","level":11,"kind":"word","term":"boundary","ko":"경계","from":"L11-75","in":"boundary","pos":"명사"}
+{"id":"V11-173","level":11,"kind":"word","term":"double","ko":"두 배가 되다","from":"L11-75","in":"doubled","pos":"동사"}
+{"id":"V11-174","level":11,"kind":"word","term":"untouched","ko":"손대지 않은","from":"L11-76","in":"untouched","pos":"형용사"}
+{"id":"V11-175","level":11,"kind":"word","term":"stonework","ko":"석조 구조물","from":"L11-76","in":"stonework","pos":"명사"}
+{"id":"V11-176","level":11,"kind":"phrase","term":"stay afloat","ko":"경영을 유지하다","from":"L11-77","in":"stayed afloat"}
+{"id":"V11-177","level":11,"kind":"word","term":"occupied","ko":"사용 중인","from":"L11-77","in":"occupied","pos":"형용사"}
+{"id":"V11-178","level":11,"kind":"word","term":"clock","ko":"시계","from":"L11-78","in":"clock","pos":"명사"}
+{"id":"V11-179","level":11,"kind":"word","term":"hand","ko":"시곗바늘","from":"L11-78","in":"hands","pos":"명사"}
+{"id":"V11-180","level":11,"kind":"word","term":"trial","ko":"재판","from":"L11-79","in":"trial","pos":"명사"}
+{"id":"V11-181","level":11,"kind":"word","term":"spectator","ko":"방청객","from":"L11-79","in":"spectators","pos":"명사"}
+{"id":"V11-182","level":11,"kind":"word","term":"shade","ko":"그늘","from":"L11-80","in":"shade","pos":"명사"}
+{"id":"V11-183","level":11,"kind":"word","term":"canopy","ko":"차양","from":"L11-80","in":"canopy","pos":"명사"}
+{"id":"V11-184","level":11,"kind":"word","term":"draw","ko":"그리다","from":"L11-81","in":"drew","pos":"동사"}
+{"id":"V11-185","level":11,"kind":"word","term":"prison","ko":"교도소","from":"L11-81","in":"prison","pos":"명사"}
+{"id":"V11-186","level":11,"kind":"word","term":"ban","ko":"금지하다","from":"L11-82","in":"banned","pos":"동사"}
+{"id":"V11-187","level":11,"kind":"word","term":"ceremony","ko":"행사","from":"L11-82","in":"ceremony","pos":"명사"}
+{"id":"V11-188","level":11,"kind":"word","term":"expedition","ko":"탐사","from":"L11-83","in":"expedition","pos":"명사"}
+{"id":"V11-189","level":11,"kind":"word","term":"wage","ko":"임금","from":"L11-83","in":"wages","pos":"명사"}
+{"id":"V11-190","level":11,"kind":"word","term":"vacancy","ko":"빈방","from":"L11-84","in":"vacancies","pos":"명사"}
+{"id":"V11-191","level":11,"kind":"word","term":"floor","ko":"층","from":"L11-84","in":"floor","pos":"명사"}
+{"id":"V11-192","level":11,"kind":"word","term":"navigate","ko":"항해하다","from":"L11-85","in":"navigated","pos":"동사"}
+{"id":"V11-193","level":11,"kind":"word","term":"compass","ko":"나침반","from":"L11-85","in":"compass","pos":"명사"}
+{"id":"V11-194","level":11,"kind":"word","term":"criticism","ko":"비판","from":"L11-86","in":"criticism","pos":"명사"}
+{"id":"V11-195","level":11,"kind":"word","term":"dissenting","ko":"반대하는","from":"L11-86","in":"dissenting","pos":"형용사"}
+{"id":"V11-196","level":11,"kind":"word","term":"sign","ko":"표지판","from":"L11-87","in":"signs","pos":"명사"}
+{"id":"V11-197","level":11,"kind":"word","term":"board","ko":"탑승하다","from":"L11-87","in":"boarded","pos":"동사"}
+{"id":"V11-198","level":11,"kind":"word","term":"photograph","ko":"사진","from":"L11-88","in":"photograph","pos":"명사"}
+{"id":"V11-199","level":11,"kind":"word","term":"prize","ko":"상","from":"L11-88","in":"prize","pos":"명사"}
+{"id":"V11-200","level":11,"kind":"word","term":"recipe","ko":"조리법","from":"L11-89","in":"recipe","pos":"명사"}
+{"id":"V11-201","level":11,"kind":"phrase","term":"local paper","ko":"지역 신문","from":"L11-89","in":"local paper"}
+{"id":"V11-202","level":11,"kind":"word","term":"prohibit","ko":"금지하다","from":"L11-90","in":"prohibited","pos":"동사"}
+{"id":"V11-203","level":11,"kind":"phrase","term":"move out","ko":"이사 나가다","from":"L11-90","in":"moved out"}
+{"id":"V11-204","level":11,"kind":"word","term":"forecast","ko":"예보","from":"L11-91","in":"forecast","pos":"명사"}
+{"id":"V11-205","level":11,"kind":"word","term":"abruptly","ko":"갑자기","from":"L11-91","in":"abruptly","pos":"부사"}
+{"id":"V11-206","level":11,"kind":"phrase","term":"change hands","ko":"소유주가 바뀌다","from":"L11-92","in":"changed hands"}
+{"id":"V11-207","level":11,"kind":"word","term":"buyer","ko":"구매자","from":"L11-92","in":"buyer","pos":"명사"}
+{"id":"V11-208","level":11,"kind":"word","term":"alone","ko":"혼자","from":"L11-93","in":"alone","pos":"부사"}
+{"id":"V11-209","level":11,"kind":"word","term":"draft","ko":"초안을 쓰다","from":"L11-93","in":"drafted","pos":"동사"}
+{"id":"V11-210","level":11,"kind":"word","term":"unanimous","ko":"만장일치의","from":"L11-94","in":"unanimous","pos":"형용사"}
+{"id":"V11-211","level":11,"kind":"phrase","term":"walk out","ko":"자리를 뜨다","from":"L11-94","in":"walked out"}
+{"id":"V11-212","level":11,"kind":"word","term":"painless","ko":"통증이 없는","from":"L11-95","in":"painless","pos":"형용사"}
+{"id":"V11-213","level":11,"kind":"phrase","term":"pain relief","ko":"통증 완화","from":"L11-95","in":"pain relief"}
+{"id":"V11-214","level":11,"kind":"word","term":"empty","ko":"비어 있는","from":"L11-96","in":"empty","pos":"형용사"}
+{"id":"V11-215","level":11,"kind":"word","term":"cancel","ko":"취소하다","from":"L11-96","in":"canceled","pos":"동사"}
+{"id":"V11-216","level":11,"kind":"phrase","term":"out of tune","ko":"음정이 어긋난","from":"L11-97","in":"out of tune"}
+{"id":"V11-217","level":11,"kind":"word","term":"accompaniment","ko":"반주","from":"L11-97","in":"accompaniment","pos":"명사"}
+{"id":"V11-218","level":11,"kind":"word","term":"tiny","ko":"매우 작은","from":"L11-98","in":"tiny","pos":"형용사"}
+{"id":"V11-219","level":11,"kind":"word","term":"outdoors","ko":"야외에서","from":"L11-98","in":"outdoors","pos":"부사"}
+{"id":"V11-220","level":11,"kind":"word","term":"leave","ko":"떠나다","from":"L11-99","in":"left","pos":"동사"}
+{"id":"V11-221","level":11,"kind":"word","term":"table","ko":"식탁","from":"L11-99","in":"table","pos":"명사"}
+{"id":"V11-222","level":11,"kind":"word","term":"evacuation","ko":"대피","from":"L11-100","in":"evacuation","pos":"명사"}
+{"id":"V11-223","level":11,"kind":"word","term":"order","ko":"명령","from":"L11-100","in":"order","pos":"명사"}

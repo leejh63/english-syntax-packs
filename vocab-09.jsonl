@@ -18,3 +18,111 @@
 {"id":"V09-18","level":9,"kind":"phrase","term":"do without ~","ko":"~없이 지내다","from":"L09-9","in":"do without"}
 {"id":"V09-19","level":9,"kind":"phrase","term":"care for ~","ko":"~을 좋아하다, 중요하게 여기다","from":"L09-10","in":"cared for","note":"주로 부정문에서 쓴다. care little for ~: ~을 대수롭지 않게 여기다"}
 {"id":"V09-20","level":9,"kind":"phrase","term":"from memory","ko":"외워서, 기억만으로","from":"L09-10","in":"from memory"}
+{"id":"V09-21","level":9,"kind":"word","term":"courtesy","ko":"배려","from":"L09-11","in":"courtesy","pos":"명사"}
+{"id":"V09-22","level":9,"kind":"word","term":"grocer","ko":"식료품상","from":"L09-11","in":"grocer","pos":"명사"}
+{"id":"V09-23","level":9,"kind":"word","term":"applause","ko":"박수","from":"L09-12","in":"applause","pos":"명사"}
+{"id":"V09-24","level":9,"kind":"word","term":"bride","ko":"신부","from":"L09-12","in":"bride","pos":"명사"}
+{"id":"V09-25","level":9,"kind":"word","term":"expressly","ko":"명시적으로","from":"L09-13","in":"expressly","pos":"부사"}
+{"id":"V09-26","level":9,"kind":"word","term":"overseas","ko":"해외","from":"L09-13","in":"overseas","pos":"부사"}
+{"id":"V09-27","level":9,"kind":"word","term":"currency","ko":"통용","from":"L09-14","in":"currency","pos":"명사"}
+{"id":"V09-28","level":9,"kind":"word","term":"calculus","ko":"미적분학","from":"L09-14","in":"calculus","pos":"명사"}
+{"id":"V09-29","level":9,"kind":"word","term":"tact","ko":"배려","from":"L09-15","in":"tact","pos":"명사"}
+{"id":"V09-30","level":9,"kind":"word","term":"vehicle","ko":"차량","from":"L09-15","in":"vehicle","pos":"명사"}
+{"id":"V09-31","level":9,"kind":"word","term":"hindsight","ko":"뒤늦은 깨달음","from":"L09-16","in":"hindsight","pos":"명사"}
+{"id":"V09-32","level":9,"kind":"word","term":"lavender","ko":"라벤더","from":"L09-16","in":"lavender","pos":"명사"}
+{"id":"V09-33","level":9,"kind":"phrase","term":"a show of hands","ko":"거수 표결","from":"L09-17","in":"a show of hands"}
+{"id":"V09-34","level":9,"kind":"word","term":"renter","ko":"세입자","from":"L09-17","in":"renters","pos":"명사"}
+{"id":"V09-35","level":9,"kind":"word","term":"stir","ko":"소동","from":"L09-18","in":"stir","pos":"명사"}
+{"id":"V09-36","level":9,"kind":"word","term":"useless","ko":"소용없는","from":"L09-18","in":"useless","pos":"형용사"}
+{"id":"V09-37","level":9,"kind":"word","term":"infer","ko":"추론하다","from":"L09-19","in":"infer","pos":"동사"}
+{"id":"V09-38","level":9,"kind":"word","term":"skip","ko":"거르다","from":"L09-19","in":"skipped","pos":"동사"}
+{"id":"V09-39","level":9,"kind":"phrase","term":"let the matter rest","ko":"그 일을 더 따지지 않다","from":"L09-20","in":"let the matter rest"}
+{"id":"V09-40","level":9,"kind":"word","term":"convoy","ko":"차량 행렬","from":"L09-20","in":"convoy","pos":"명사"}
+{"id":"V09-41","level":9,"kind":"word","term":"proof","ko":"증거","from":"L09-21","in":"proof","pos":"명사"}
+{"id":"V09-42","level":9,"kind":"word","term":"footpath","ko":"보행로","from":"L09-21","in":"footpath","pos":"명사"}
+{"id":"V09-43","level":9,"kind":"word","term":"merit","ko":"~할 가치가 있다","from":"L09-22","in":"merits","pos":"동사"}
+{"id":"V09-44","level":9,"kind":"word","term":"map","ko":"지도","from":"L09-22","in":"maps","pos":"명사"}
+{"id":"V09-45","level":9,"kind":"word","term":"scrutiny","ko":"정밀 검토","from":"L09-23","in":"scrutiny","pos":"명사"}
+{"id":"V09-46","level":9,"kind":"word","term":"publicist","ko":"홍보 담당자","from":"L09-23","in":"publicists","pos":"명사"}
+{"id":"V09-47","level":9,"kind":"word","term":"fold","ko":"접다","from":"L09-24","in":"folded","pos":"동사"}
+{"id":"V09-48","level":9,"kind":"word","term":"stable","ko":"마구간","from":"L09-24","in":"stable","pos":"명사"}
+{"id":"V09-49","level":9,"kind":"word","term":"unaware","ko":"알지 못하는","from":"L09-25","in":"unaware","pos":"형용사"}
+{"id":"V09-50","level":9,"kind":"word","term":"ashore","ko":"뭍으로","from":"L09-25","in":"ashore","pos":"부사"}
+{"id":"V09-51","level":9,"kind":"word","term":"clue","ko":"단서","from":"L09-26","in":"clue","pos":"명사"}
+{"id":"V09-52","level":9,"kind":"word","term":"spread","ko":"퍼지다","from":"L09-26","in":"spread","pos":"동사"}
+{"id":"V09-53","level":9,"kind":"word","term":"discretion","ko":"신중한 배려","from":"L09-27","in":"discretion","pos":"명사"}
+{"id":"V09-54","level":9,"kind":"word","term":"matinee","ko":"낮 공연","from":"L09-27","in":"matinee","pos":"명사"}
+{"id":"V09-55","level":9,"kind":"word","term":"assurance","ko":"확언","from":"L09-28","in":"assurance","pos":"명사"}
+{"id":"V09-56","level":9,"kind":"word","term":"member","ko":"구성원","from":"L09-28","in":"members","pos":"명사"}
+{"id":"V09-57","level":9,"kind":"word","term":"nest","ko":"둥지를 틀다","from":"L09-29","in":"nested","pos":"동사"}
+{"id":"V09-58","level":9,"kind":"word","term":"queue","ko":"줄","from":"L09-30","in":"queue","pos":"명사"}
+{"id":"V09-59","level":9,"kind":"word","term":"discontinue","ko":"중단하다","from":"L09-31","in":"discontinued","pos":"동사"}
+{"id":"V09-60","level":9,"kind":"word","term":"chimney","ko":"굴뚝","from":"L09-32","in":"chimneys","pos":"명사"}
+{"id":"V09-61","level":9,"kind":"word","term":"recording","ko":"녹음","from":"L09-33","in":"recording","pos":"명사"}
+{"id":"V09-62","level":9,"kind":"phrase","term":"in advance","ko":"미리","from":"L09-34","in":"in advance"}
+{"id":"V09-63","level":9,"kind":"word","term":"builder","ko":"시공업자","from":"L09-35","in":"builders","pos":"명사"}
+{"id":"V09-64","level":9,"kind":"word","term":"ship","ko":"선박","from":"L09-36","in":"ship","pos":"명사"}
+{"id":"V09-65","level":9,"kind":"word","term":"shut","ko":"닫힌","from":"L09-37","in":"shut","pos":"형용사"}
+{"id":"V09-66","level":9,"kind":"word","term":"appear","ko":"출연하다","from":"L09-38","in":"appeared","pos":"동사"}
+{"id":"V09-67","level":9,"kind":"word","term":"envelope","ko":"봉투","from":"L09-39","in":"envelope","pos":"명사"}
+{"id":"V09-68","level":9,"kind":"word","term":"blackboard","ko":"칠판","from":"L09-40","in":"blackboard","pos":"명사"}
+{"id":"V09-69","level":9,"kind":"word","term":"staff","ko":"직원","from":"L09-41","in":"staff","pos":"명사"}
+{"id":"V09-70","level":9,"kind":"word","term":"own","ko":"소유하다","from":"L09-42","in":"owned","pos":"동사"}
+{"id":"V09-71","level":9,"kind":"word","term":"elsewhere","ko":"다른 곳으로","from":"L09-43","in":"elsewhere","pos":"부사"}
+{"id":"V09-72","level":9,"kind":"word","term":"salary","ko":"급여","from":"L09-44","in":"salary","pos":"명사"}
+{"id":"V09-73","level":9,"kind":"word","term":"audience","ko":"관객","from":"L09-45","in":"audience","pos":"명사"}
+{"id":"V09-74","level":9,"kind":"word","term":"rebuild","ko":"다시 짓다","from":"L09-46","in":"rebuild","pos":"동사"}
+{"id":"V09-75","level":9,"kind":"word","term":"renew","ko":"갱신하다","from":"L09-47","in":"renewed","pos":"동사"}
+{"id":"V09-76","level":9,"kind":"word","term":"withdraw","ko":"회수하다","from":"L09-48","in":"withdrew","pos":"동사"}
+{"id":"V09-77","level":9,"kind":"word","term":"question","ko":"질문","from":"L09-49","in":"question","pos":"명사"}
+{"id":"V09-78","level":9,"kind":"word","term":"hear","ko":"듣다","from":"L09-50","in":"heard","pos":"동사"}
+{"id":"V09-79","level":9,"kind":"word","term":"fortune","ko":"거금","from":"L09-51","in":"fortune","pos":"명사"}
+{"id":"V09-80","level":9,"kind":"word","term":"midnight","ko":"자정","from":"L09-52","in":"midnight","pos":"명사"}
+{"id":"V09-81","level":9,"kind":"word","term":"archive","ko":"기록 보관소","from":"L09-53","in":"archive","pos":"명사"}
+{"id":"V09-82","level":9,"kind":"word","term":"menu","ko":"메뉴","from":"L09-54","in":"menu","pos":"명사"}
+{"id":"V09-83","level":9,"kind":"word","term":"false","ko":"가짜의","from":"L09-55","in":"false","pos":"형용사"}
+{"id":"V09-84","level":9,"kind":"word","term":"triple","ko":"세 배가 되다","from":"L09-56","in":"tripled","pos":"동사"}
+{"id":"V09-85","level":9,"kind":"word","term":"serve","ko":"음식을 내다","from":"L09-57","in":"served","pos":"동사"}
+{"id":"V09-86","level":9,"kind":"word","term":"trial","ko":"재판","from":"L09-58","in":"trial","pos":"명사"}
+{"id":"V09-87","level":9,"kind":"word","term":"row","ko":"줄","from":"L09-59","in":"rows","pos":"명사"}
+{"id":"V09-88","level":9,"kind":"word","term":"visible","ko":"보이는","from":"L09-60","in":"visible","pos":"형용사"}
+{"id":"V09-89","level":9,"kind":"word","term":"varnish","ko":"니스","from":"L09-61","in":"varnish","pos":"명사"}
+{"id":"V09-90","level":9,"kind":"word","term":"pool","ko":"공동으로 모으다","from":"L09-62","in":"pooled","pos":"동사"}
+{"id":"V09-91","level":9,"kind":"word","term":"clear","ko":"맑은","from":"L09-63","in":"clear","pos":"형용사"}
+{"id":"V09-92","level":9,"kind":"word","term":"alarm","ko":"경보","from":"L09-64","in":"alarm","pos":"명사"}
+{"id":"V09-93","level":9,"kind":"word","term":"groceries","ko":"식료품","from":"L09-65","in":"groceries","pos":"명사"}
+{"id":"V09-94","level":9,"kind":"word","term":"technique","ko":"기법","from":"L09-66","in":"technique","pos":"명사"}
+{"id":"V09-95","level":9,"kind":"word","term":"king","ko":"왕","from":"L09-67","in":"king","pos":"명사"}
+{"id":"V09-96","level":9,"kind":"word","term":"disagree","ko":"반대하다","from":"L09-68","in":"disagree","pos":"동사"}
+{"id":"V09-97","level":9,"kind":"word","term":"chapel","ko":"예배당","from":"L09-69","in":"chapel","pos":"명사"}
+{"id":"V09-98","level":9,"kind":"word","term":"legible","ko":"읽을 수 있는","from":"L09-70","in":"legible","pos":"형용사"}
+{"id":"V09-99","level":9,"kind":"word","term":"footprint","ko":"발자국","from":"L09-71","in":"footprints","pos":"명사"}
+{"id":"V09-100","level":9,"kind":"word","term":"publish","ko":"게재하다","from":"L09-72","in":"publish","pos":"동사"}
+{"id":"V09-101","level":9,"kind":"word","term":"script","ko":"대본","from":"L09-73","in":"script","pos":"명사"}
+{"id":"V09-102","level":9,"kind":"word","term":"abroad","ko":"해외","from":"L09-74","in":"abroad","pos":"부사"}
+{"id":"V09-103","level":9,"kind":"word","term":"act","ko":"막","from":"L09-75","in":"act","pos":"명사"}
+{"id":"V09-104","level":9,"kind":"word","term":"band","ko":"밴드","from":"L09-76","in":"band","pos":"명사"}
+{"id":"V09-105","level":9,"kind":"word","term":"headline","ko":"기사 제목","from":"L09-77","in":"headline","pos":"명사"}
+{"id":"V09-106","level":9,"kind":"word","term":"birdseed","ko":"새 모이","from":"L09-78","in":"birdseed","pos":"명사"}
+{"id":"V09-107","level":9,"kind":"word","term":"abandon","ko":"포기하다","from":"L09-79","in":"abandoned","pos":"동사"}
+{"id":"V09-108","level":9,"kind":"phrase","term":"night shift","ko":"야간 근무조","from":"L09-80","in":"night shift"}
+{"id":"V09-109","level":9,"kind":"word","term":"hit","ko":"인기작","from":"L09-81","in":"hit","pos":"명사"}
+{"id":"V09-110","level":9,"kind":"word","term":"ballot","ko":"투표용지","from":"L09-82","in":"ballot","pos":"명사"}
+{"id":"V09-111","level":9,"kind":"word","term":"tear","ko":"눈물","from":"L09-83","in":"tears","pos":"명사"}
+{"id":"V09-112","level":9,"kind":"word","term":"original","ko":"원본","from":"L09-84","in":"originals","pos":"명사"}
+{"id":"V09-113","level":9,"kind":"word","term":"sunset","ko":"일몰","from":"L09-85","in":"sunset","pos":"명사"}
+{"id":"V09-114","level":9,"kind":"phrase","term":"deciding vote","ko":"결정표","from":"L09-86","in":"deciding vote"}
+{"id":"V09-115","level":9,"kind":"word","term":"initials","ko":"이니셜","from":"L09-87","in":"initials","pos":"명사"}
+{"id":"V09-116","level":9,"kind":"word","term":"hearing","ko":"공청회","from":"L09-88","in":"hearing","pos":"명사"}
+{"id":"V09-117","level":9,"kind":"word","term":"manuscript","ko":"원고","from":"L09-89","in":"manuscript","pos":"명사"}
+{"id":"V09-118","level":9,"kind":"word","term":"tractor","ko":"트랙터","from":"L09-90","in":"tractor","pos":"명사"}
+{"id":"V09-119","level":9,"kind":"phrase","term":"back door","ko":"뒷문","from":"L09-91","in":"back door"}
+{"id":"V09-120","level":9,"kind":"word","term":"owner","ko":"소유주","from":"L09-92","in":"owner","pos":"명사"}
+{"id":"V09-121","level":9,"kind":"word","term":"chart","ko":"해도","from":"L09-93","in":"charts","pos":"명사"}
+{"id":"V09-122","level":9,"kind":"word","term":"courier","ko":"택배 기사","from":"L09-94","in":"courier","pos":"명사"}
+{"id":"V09-123","level":9,"kind":"word","term":"unharmed","ko":"다치지 않은","from":"L09-95","in":"unharmed","pos":"형용사"}
+{"id":"V09-124","level":9,"kind":"word","term":"total","ko":"합계","from":"L09-96","in":"totals","pos":"명사"}
+{"id":"V09-125","level":9,"kind":"word","term":"payroll","ko":"급여 명부","from":"L09-97","in":"payroll","pos":"명사"}
+{"id":"V09-126","level":9,"kind":"word","term":"answer","ko":"전화를 받다","from":"L09-98","in":"answered","pos":"동사"}
+{"id":"V09-127","level":9,"kind":"word","term":"draw","ko":"커튼을 치다","from":"L09-99","in":"drew","pos":"동사"}
+{"id":"V09-128","level":9,"kind":"word","term":"mill","ko":"방앗간","from":"L09-100","in":"mill","pos":"명사"}

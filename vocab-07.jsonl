@@ -22,3 +22,110 @@
 {"id":"V07-22","level":7,"kind":"phrase","term":"leave out","ko":"빠뜨리다","from":"L07-9","in":"leave out"}
 {"id":"V07-23","level":7,"kind":"phrase","term":"it occurs to A that ~","ko":"A에게 ~라는 생각이 떠오르다","from":"L07-10","in":"occur to me"}
 {"id":"V07-24","level":7,"kind":"phrase","term":"draw attention to ~","ko":"~에 주의를 돌리게 하다, ~을 지적하다","from":"L07-10","in":"drew attention to"}
+{"id":"V07-25","level":7,"kind":"phrase","term":"make sense","ko":"이해가 되다","from":"L07-11","in":"make sense"}
+{"id":"V07-26","level":7,"kind":"word","term":"prefer","ko":"선호하다","from":"L07-11","in":"preferred","pos":"동사"}
+{"id":"V07-27","level":7,"kind":"phrase","term":"beyond doubt","ko":"의심할 여지없는","from":"L07-12","in":"beyond doubt"}
+{"id":"V07-28","level":7,"kind":"word","term":"dispute","ko":"분쟁","from":"L07-12","in":"dispute","pos":"명사"}
+{"id":"V07-29","level":7,"kind":"word","term":"differ","ko":"다르다","from":"L07-13","in":"differed","pos":"동사"}
+{"id":"V07-30","level":7,"kind":"word","term":"ring","ko":"울리다","from":"L07-13","in":"rang","pos":"동사"}
+{"id":"V07-31","level":7,"kind":"phrase","term":"make no mention of","ko":"언급하지 않다","from":"L07-14","in":"made no mention of"}
+{"id":"V07-32","level":7,"kind":"word","term":"ambulance","ko":"구급차","from":"L07-14","in":"ambulance","pos":"명사"}
+{"id":"V07-33","level":7,"kind":"word","term":"attach","ko":"부여하다","from":"L07-15","in":"attach","pos":"동사"}
+{"id":"V07-34","level":7,"kind":"word","term":"witness","ko":"증인","from":"L07-16","in":"witnesses","pos":"명사"}
+{"id":"V07-35","level":7,"kind":"word","term":"ban","ko":"금지하다","from":"L07-16","in":"banned","pos":"동사"}
+{"id":"V07-36","level":7,"kind":"word","term":"assertion","ko":"주장","from":"L07-17","in":"assertion","pos":"명사"}
+{"id":"V07-37","level":7,"kind":"word","term":"personal","ko":"개인적인","from":"L07-17","in":"personal","pos":"형용사"}
+{"id":"V07-38","level":7,"kind":"word","term":"endorse","ko":"지지하다","from":"L07-18","in":"endorse","pos":"동사"}
+{"id":"V07-39","level":7,"kind":"phrase","term":"ahead of schedule","ko":"예정보다 빨리","from":"L07-18","in":"ahead of schedule"}
+{"id":"V07-40","level":7,"kind":"word","term":"sole","ko":"유일한","from":"L07-19","in":"sole","pos":"형용사"}
+{"id":"V07-41","level":7,"kind":"word","term":"thief","ko":"도둑","from":"L07-19","in":"thieves","pos":"명사"}
+{"id":"V07-42","level":7,"kind":"phrase","term":"much less","ko":"하물며 ~는 더더욱 아닌","from":"L07-20","in":"much less"}
+{"id":"V07-43","level":7,"kind":"phrase","term":"go ahead","ko":"예정대로 진행되다","from":"L07-20","in":"went ahead"}
+{"id":"V07-44","level":7,"kind":"word","term":"margin","ko":"여백","from":"L07-21","in":"margin","pos":"명사"}
+{"id":"V07-45","level":7,"kind":"word","term":"genuine","ko":"진짜인","from":"L07-21","in":"genuine","pos":"형용사"}
+{"id":"V07-46","level":7,"kind":"word","term":"scrutiny","ko":"면밀한 검토","from":"L07-22","in":"scrutiny","pos":"명사"}
+{"id":"V07-47","level":7,"kind":"word","term":"tower","ko":"탑","from":"L07-22","in":"tower","pos":"명사"}
+{"id":"V07-48","level":7,"kind":"phrase","term":"account for","ko":"설명하다","from":"L07-23","in":"account for"}
+{"id":"V07-49","level":7,"kind":"word","term":"vacancy","ko":"빈방","from":"L07-23","in":"vacancies","pos":"명사"}
+{"id":"V07-50","level":7,"kind":"word","term":"revealing","ko":"많은 것을 드러내는","from":"L07-24","in":"revealing","pos":"형용사"}
+{"id":"V07-51","level":7,"kind":"word","term":"harmless","ko":"해롭지 않은","from":"L07-24","in":"harmless","pos":"형용사"}
+{"id":"V07-52","level":7,"kind":"phrase","term":"the better part of","ko":"~의 대부분","from":"L07-25","in":"the better part of"}
+{"id":"V07-53","level":7,"kind":"word","term":"mislead","ko":"잘못 인도하다","from":"L07-25","in":"misled","pos":"동사"}
+{"id":"V07-54","level":7,"kind":"word","term":"apparent","ko":"분명한","from":"L07-26","in":"apparent","pos":"형용사"}
+{"id":"V07-55","level":7,"kind":"word","term":"translate","ko":"번역하다","from":"L07-26","in":"translated","pos":"동사"}
+{"id":"V07-56","level":7,"kind":"word","term":"doubt","ko":"의심하다","from":"L07-27","in":"doubt","pos":"동사"}
+{"id":"V07-57","level":7,"kind":"phrase","term":"hand signals","ko":"수신호","from":"L07-27","in":"hand signals"}
+{"id":"V07-58","level":7,"kind":"phrase","term":"break the story","ko":"특종을 보도하다","from":"L07-28","in":"broke the story"}
+{"id":"V07-59","level":7,"kind":"word","term":"sandwich","ko":"샌드위치","from":"L07-28","in":"sandwiches","pos":"명사"}
+{"id":"V07-60","level":7,"kind":"word","term":"land","ko":"토지","from":"L07-29","in":"land","pos":"명사"}
+{"id":"V07-61","level":7,"kind":"word","term":"damage","ko":"손상","from":"L07-30","in":"damage","pos":"명사"}
+{"id":"V07-62","level":7,"kind":"word","term":"conductor","ko":"지휘자","from":"L07-31","in":"conductor","pos":"명사"}
+{"id":"V07-63","level":7,"kind":"phrase","term":"upside down","ko":"거꾸로","from":"L07-32","in":"upside down"}
+{"id":"V07-64","level":7,"kind":"word","term":"overtime","ko":"초과근무","from":"L07-33","in":"overtime","pos":"명사"}
+{"id":"V07-65","level":7,"kind":"word","term":"whisper","ko":"속삭이다","from":"L07-34","in":"whispered","pos":"동사"}
+{"id":"V07-66","level":7,"kind":"word","term":"search","ko":"찾아보다","from":"L07-35","in":"searched","pos":"동사"}
+{"id":"V07-67","level":7,"kind":"word","term":"painless","ko":"통증이 없는","from":"L07-36","in":"painless","pos":"형용사"}
+{"id":"V07-68","level":7,"kind":"word","term":"fund","ko":"기금","from":"L07-37","in":"fund","pos":"명사"}
+{"id":"V07-69","level":7,"kind":"word","term":"accurate","ko":"정확한","from":"L07-38","in":"accurate","pos":"형용사"}
+{"id":"V07-70","level":7,"kind":"word","term":"pharmacy","ko":"약국","from":"L07-39","in":"pharmacy","pos":"명사"}
+{"id":"V07-71","level":7,"kind":"word","term":"proof","ko":"교정쇄","from":"L07-40","in":"proofs","pos":"명사"}
+{"id":"V07-72","level":7,"kind":"word","term":"fisherman","ko":"어부","from":"L07-41","in":"fishermen","pos":"명사"}
+{"id":"V07-73","level":7,"kind":"word","term":"hall","ko":"강당","from":"L07-42","in":"hall","pos":"명사"}
+{"id":"V07-74","level":7,"kind":"word","term":"call","ko":"전화","from":"L07-43","in":"call","pos":"명사"}
+{"id":"V07-75","level":7,"kind":"word","term":"informal","ko":"비공식적인","from":"L07-44","in":"informal","pos":"형용사"}
+{"id":"V07-76","level":7,"kind":"phrase","term":"dirt road","ko":"비포장도로","from":"L07-45","in":"dirt road"}
+{"id":"V07-77","level":7,"kind":"word","term":"untouched","ko":"손대지 않은","from":"L07-46","in":"untouched","pos":"형용사"}
+{"id":"V07-78","level":7,"kind":"word","term":"divert","ko":"우회시키다","from":"L07-47","in":"diverted","pos":"동사"}
+{"id":"V07-79","level":7,"kind":"word","term":"interpreter","ko":"통역사","from":"L07-48","in":"interpreter","pos":"명사"}
+{"id":"V07-80","level":7,"kind":"word","term":"ferry","ko":"나룻배","from":"L07-49","in":"ferry","pos":"명사"}
+{"id":"V07-81","level":7,"kind":"word","term":"portrait","ko":"인물 사진","from":"L07-50","in":"portraits","pos":"명사"}
+{"id":"V07-82","level":7,"kind":"word","term":"protect","ko":"보호하다","from":"L07-51","in":"protected","pos":"동사"}
+{"id":"V07-83","level":7,"kind":"word","term":"handmade","ko":"손으로 만든","from":"L07-52","in":"handmade","pos":"형용사"}
+{"id":"V07-84","level":7,"kind":"word","term":"unanimous","ko":"만장일치의","from":"L07-53","in":"unanimous","pos":"형용사"}
+{"id":"V07-85","level":7,"kind":"word","term":"missing","ko":"사라진","from":"L07-54","in":"missing","pos":"형용사"}
+{"id":"V07-86","level":7,"kind":"word","term":"share","ko":"공유하다","from":"L07-55","in":"shared","pos":"동사"}
+{"id":"V07-87","level":7,"kind":"word","term":"return","ko":"돌아오다","from":"L07-56","in":"returned","pos":"동사"}
+{"id":"V07-88","level":7,"kind":"word","term":"fade","ko":"바래다","from":"L07-57","in":"faded","pos":"동사"}
+{"id":"V07-89","level":7,"kind":"word","term":"punctuality","ko":"시간 엄수","from":"L07-58","in":"punctuality","pos":"명사"}
+{"id":"V07-90","level":7,"kind":"word","term":"departure","ko":"출항","from":"L07-59","in":"departure","pos":"명사"}
+{"id":"V07-91","level":7,"kind":"word","term":"date","ko":"공연일","from":"L07-60","in":"date","pos":"명사"}
+{"id":"V07-92","level":7,"kind":"word","term":"uniform","ko":"제복","from":"L07-61","in":"uniform","pos":"명사"}
+{"id":"V07-93","level":7,"kind":"word","term":"accessible","ko":"접근 가능한","from":"L07-62","in":"accessible","pos":"형용사"}
+{"id":"V07-94","level":7,"kind":"word","term":"receipt","ko":"영수증","from":"L07-63","in":"receipt","pos":"명사"}
+{"id":"V07-95","level":7,"kind":"word","term":"shelf","ko":"서가","from":"L07-64","in":"shelves","pos":"명사"}
+{"id":"V07-96","level":7,"kind":"word","term":"entry","ko":"입장","from":"L07-65","in":"entry","pos":"명사"}
+{"id":"V07-97","level":7,"kind":"word","term":"corridor","ko":"복도","from":"L07-66","in":"corridor","pos":"명사"}
+{"id":"V07-98","level":7,"kind":"word","term":"soil","ko":"토양","from":"L07-67","in":"soil","pos":"명사"}
+{"id":"V07-99","level":7,"kind":"word","term":"ink","ko":"잉크","from":"L07-68","in":"ink","pos":"명사"}
+{"id":"V07-100","level":7,"kind":"word","term":"seal","ko":"봉하다","from":"L07-69","in":"sealed","pos":"동사"}
+{"id":"V07-101","level":7,"kind":"word","term":"unstable","ko":"불안정한","from":"L07-70","in":"unstable","pos":"형용사"}
+{"id":"V07-102","level":7,"kind":"word","term":"criticism","ko":"비판","from":"L07-71","in":"criticism","pos":"명사"}
+{"id":"V07-103","level":7,"kind":"word","term":"panel","ko":"심사단","from":"L07-72","in":"panel","pos":"명사"}
+{"id":"V07-104","level":7,"kind":"phrase","term":"bottled water","ko":"생수","from":"L07-73","in":"bottled water"}
+{"id":"V07-105","level":7,"kind":"word","term":"fully","ko":"완전히","from":"L07-74","in":"fully","pos":"부사"}
+{"id":"V07-106","level":7,"kind":"word","term":"shorten","ko":"단축하다","from":"L07-75","in":"shortened","pos":"동사"}
+{"id":"V07-107","level":7,"kind":"word","term":"request","ko":"요청하다","from":"L07-76","in":"requested","pos":"동사"}
+{"id":"V07-108","level":7,"kind":"word","term":"port","ko":"항구","from":"L07-77","in":"port","pos":"명사"}
+{"id":"V07-109","level":7,"kind":"word","term":"predate","ko":"~보다 먼저 생기다","from":"L07-78","in":"predated","pos":"동사"}
+{"id":"V07-110","level":7,"kind":"word","term":"optional","ko":"선택적인","from":"L07-79","in":"optional","pos":"형용사"}
+{"id":"V07-111","level":7,"kind":"phrase","term":"fill up","ko":"가득 차다","from":"L07-80","in":"filled up"}
+{"id":"V07-112","level":7,"kind":"word","term":"miss","ko":"놓치다","from":"L07-81","in":"missed","pos":"동사"}
+{"id":"V07-113","level":7,"kind":"word","term":"locally","ko":"현지에서","from":"L07-82","in":"locally","pos":"부사"}
+{"id":"V07-114","level":7,"kind":"word","term":"florist","ko":"꽃집 주인","from":"L07-83","in":"florist","pos":"명사"}
+{"id":"V07-115","level":7,"kind":"word","term":"simple","ko":"간단한","from":"L07-84","in":"simple","pos":"형용사"}
+{"id":"V07-116","level":7,"kind":"word","term":"publisher","ko":"출판사","from":"L07-85","in":"publisher","pos":"명사"}
+{"id":"V07-117","level":7,"kind":"word","term":"captain","ko":"주장","from":"L07-86","in":"captain","pos":"명사"}
+{"id":"V07-118","level":7,"kind":"word","term":"brother","ko":"형제","from":"L07-87","in":"brothers","pos":"명사"}
+{"id":"V07-119","level":7,"kind":"word","term":"add","ko":"더하다","from":"L07-88","in":"added","pos":"동사"}
+{"id":"V07-120","level":7,"kind":"word","term":"alone","ko":"혼자","from":"L07-89","in":"alone","pos":"부사"}
+{"id":"V07-121","level":7,"kind":"phrase","term":"walk out","ko":"자리를 박차고 나가다","from":"L07-90","in":"walked out"}
+{"id":"V07-122","level":7,"kind":"word","term":"singer","ko":"가수","from":"L07-91","in":"singers","pos":"명사"}
+{"id":"V07-123","level":7,"kind":"word","term":"urgent","ko":"긴급한","from":"L07-92","in":"urgent","pos":"형용사"}
+{"id":"V07-124","level":7,"kind":"word","term":"trial","ko":"재판","from":"L07-93","in":"trial","pos":"명사"}
+{"id":"V07-125","level":7,"kind":"word","term":"empty","ko":"비어 있는","from":"L07-94","in":"empty","pos":"형용사"}
+{"id":"V07-126","level":7,"kind":"word","term":"crowd","ko":"군중","from":"L07-95","in":"crowd","pos":"명사"}
+{"id":"V07-127","level":7,"kind":"word","term":"parking","ko":"주차","from":"L07-96","in":"parking","pos":"명사"}
+{"id":"V07-128","level":7,"kind":"word","term":"debt","ko":"부채","from":"L07-97","in":"debts","pos":"명사"}
+{"id":"V07-129","level":7,"kind":"word","term":"recipe","ko":"조리법","from":"L07-98","in":"recipe","pos":"명사"}
+{"id":"V07-130","level":7,"kind":"word","term":"dawn","ko":"새벽","from":"L07-99","in":"dawn","pos":"명사"}
+{"id":"V07-131","level":7,"kind":"word","term":"sled","ko":"썰매","from":"L07-100","in":"sled","pos":"명사"}
